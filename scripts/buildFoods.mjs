@@ -88,7 +88,8 @@ for (const rawLine of readFileSync("data/foods.txt", "utf8").split(/\r?\n/)) {
     const separator = portion.lastIndexOf(" ");
     return { label: portion.slice(0, separator), amount: Number(portion.slice(separator + 1)) };
   });
-  if (portions.some(({ label, amount }) => !label || !(amount > 0))) throw new Error(`Bad portion in ${name}`);
+  if (portions.some(({ label, amount }) => !label || !(amount > 0)))
+    throw new Error(`Bad portion in ${name}`);
   const food = {
     id: slug(name),
     name,

@@ -34,8 +34,17 @@ export function ProgressRing({
     strokeLinecap: "round" as const,
   };
   return (
-    <Box sx={{ position: "relative", width: size, height: size, flexShrink: 0 }} role="img" aria-label={label}>
-      <svg width={size} height={size} style={{ transform: "rotate(-90deg)", display: "block" }} aria-hidden="true">
+    <Box
+      sx={{ position: "relative", width: size, height: size, flexShrink: 0 }}
+      role="img"
+      aria-label={label}
+    >
+      <svg
+        width={size}
+        height={size}
+        style={{ transform: "rotate(-90deg)", display: "block" }}
+        aria-hidden="true"
+      >
         <circle {...circle} stroke={color} strokeOpacity={0.16} />
         {first > 0.004 && (
           <circle

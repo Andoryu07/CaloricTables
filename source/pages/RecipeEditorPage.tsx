@@ -41,7 +41,26 @@ import { formatNumber, formatNutrient, numberToInput, parseNumber } from "../log
 import { scaleNutrients } from "../logic/nutrients";
 import { texts } from "../translations/cs";
 
-const icons = ["🍲", "🥘", "🍝", "🍛", "🥗", "🍜", "🍕", "🌮", "🥪", "🍳", "🥞", "🍰", "🍪", "🥣", "🥤", "🍗", "🐟", "🥦"];
+const icons = [
+  "🍲",
+  "🥘",
+  "🍝",
+  "🍛",
+  "🥗",
+  "🍜",
+  "🍕",
+  "🌮",
+  "🥪",
+  "🍳",
+  "🥞",
+  "🍰",
+  "🍪",
+  "🥣",
+  "🥤",
+  "🍗",
+  "🐟",
+  "🥦",
+];
 
 export function RecipeEditorPage() {
   const { recipeId } = useParams();
@@ -67,7 +86,9 @@ function RecipeEditor({ original, ingredients: initialIngredients }: RecipeEdito
   const showMessage = useMessage();
   const [name, setName] = useState(original?.name ?? "");
   const [icon, setIcon] = useState(original?.icon ?? icons[0]);
-  const [servingsText, setServingsText] = useState(numberToInput(original?.servings ?? (initialIngredients.length ? 1 : 4)));
+  const [servingsText, setServingsText] = useState(
+    numberToInput(original?.servings ?? (initialIngredients.length ? 1 : 4)),
+  );
   const [weightText, setWeightText] = useState(numberToInput(original?.cookedWeight));
   const [note, setNote] = useState(original?.note ?? "");
   const [ingredients, setIngredients] = useState(original?.ingredients ?? initialIngredients);
@@ -118,129 +139,138 @@ function RecipeEditor({ original, ingredients: initialIngredients }: RecipeEdito
 
   return (
     <>
-    <form onSubmit={(event) => void save(event)}>
-      <Stack direction="row" spacing={1}>
-        <TextField
-          select
-          label={texts.recipe.icon}
-          value={icon}
-          onChange={(event) => setIcon(event.target.value)}
-          sx={{ width: 96 }}
-        >
-          {icons.map((option) => (
-            <MenuItem key={option} value={option}>
-              {option}
-            </MenuItem>
-          ))}
-        </TextField>
-        <TextField
-          label={texts.recipe.name}
-          value={name}
-          onChange={(event) => setName(event.target.value)}
-          slotProps={{ htmlInput: { maxLength: 100 } }}
-          required
-        />
-      </Stack>
-      <Stack direction="row" spacing={1}>
-        <NumberField label={texts.recipe.servings} value={servingsText} onChange={setServingsText} required />
-        <NumberField label={texts.recipe.cookedWeight} value={weightText} onChange={setWeightText} isInteger />
-      </Stack>
-      <Typography variant="caption" color="text.secondary">
-        {texts.recipe.cookedWeightHint}
-      </Typography>
-
-      <SectionHeader title={texts.recipe.ingredients} />
-      <Card>
-        {ingredients.length === 0 ? (
-          <CardContent>
-            <Typography color="text.secondary">{texts.recipe.noIngredients}</Typography>
-          </CardContent>
-        ) : (
-          <List disablePadding>
-            {ingredients.map(({ food, amount }, index) => (
-              <ListItem
-                key={`${food.id}${index}`}
-                disablePadding
-                divider={index < ingredients.length - 1}
-                secondaryAction={
-                  <IconButton
-                    edge="end"
-                    aria-label={texts.recipe.removeIngredient(food.name)}
-                    onClick={() => setIngredients(ingredients.filter((_, position) => position !== index))}
-                  >
-                    <DeleteOutlineRoundedIcon />
-                  </IconButton>
-                }
-              >
-                <ListItemButton onClick={() => setEdited({ food, amount, index })}>
-                  <ListItemAvatar>
-                    <FoodAvatar icon={food.icon} />
-                  </ListItemAvatar>
-                  <ListItemText
-                    primary={food.name}
-                    secondary={`${formatNumber(amount, 1)} ${food.unit} · ${formatNutrient(
-                      "energy",
-                      ((food.nutrients.energy ?? 0) * amount) / 100,
-                    )}`}
-                  />
-                </ListItemButton>
-              </ListItem>
+      <form onSubmit={(event) => void save(event)}>
+        <Stack direction="row" spacing={1}>
+          <TextField
+            select
+            label={texts.recipe.icon}
+            value={icon}
+            onChange={(event) => setIcon(event.target.value)}
+            sx={{ width: 96 }}
+          >
+            {icons.map((option) => (
+              <MenuItem key={option} value={option}>
+                {option}
+              </MenuItem>
             ))}
-          </List>
-        )}
-      </Card>
-      <Button
-        variant="outlined"
-        fullWidth
-        startIcon={<AddRoundedIcon />}
-        onClick={() => setIsPicking(true)}
-        sx={{ mt: 1.5 }}
-      >
-        {texts.recipe.addIngredient}
-      </Button>
-
-      {ingredients.length > 0 && servings > 0 && (
-        <>
-          <SectionHeader title={texts.recipe.perServing} />
-          <Card>
-            <CardContent sx={{ pt: 0 }}>
-              <NutrientTable nutrients={perServing} />
-            </CardContent>
-          </Card>
-        </>
-      )}
-
-      <TextField
-        label={texts.recipe.note}
-        value={note}
-        onChange={(event) => setNote(event.target.value)}
-        multiline
-        minRows={3}
-        slotProps={{ htmlInput: { maxLength: 4000 } }}
-        sx={{ mt: 3 }}
-      />
-      {!isValid && (
-        <Typography variant="body2" color="text.secondary">
-          {texts.recipe.required}
+          </TextField>
+          <TextField
+            label={texts.recipe.name}
+            value={name}
+            onChange={(event) => setName(event.target.value)}
+            slotProps={{ htmlInput: { maxLength: 100 } }}
+            required
+          />
+        </Stack>
+        <Stack direction="row" spacing={1}>
+          <NumberField
+            label={texts.recipe.servings}
+            value={servingsText}
+            onChange={setServingsText}
+            required
+          />
+          <NumberField
+            label={texts.recipe.cookedWeight}
+            value={weightText}
+            onChange={setWeightText}
+            isInteger
+          />
+        </Stack>
+        <Typography variant="caption" color="text.secondary">
+          {texts.recipe.cookedWeightHint}
         </Typography>
-      )}
-      <Stack direction="row" spacing={1} sx={{ mt: 2 }}>
+
+        <SectionHeader title={texts.recipe.ingredients} />
+        <Card>
+          {ingredients.length === 0 ? (
+            <CardContent>
+              <Typography color="text.secondary">{texts.recipe.noIngredients}</Typography>
+            </CardContent>
+          ) : (
+            <List disablePadding>
+              {ingredients.map(({ food, amount }, index) => (
+                <ListItem
+                  key={`${food.id}${index}`}
+                  disablePadding
+                  divider={index < ingredients.length - 1}
+                  secondaryAction={
+                    <IconButton
+                      edge="end"
+                      aria-label={texts.recipe.removeIngredient(food.name)}
+                      onClick={() => setIngredients(ingredients.filter((_, position) => position !== index))}
+                    >
+                      <DeleteOutlineRoundedIcon />
+                    </IconButton>
+                  }
+                >
+                  <ListItemButton onClick={() => setEdited({ food, amount, index })}>
+                    <ListItemAvatar>
+                      <FoodAvatar icon={food.icon} />
+                    </ListItemAvatar>
+                    <ListItemText
+                      primary={food.name}
+                      secondary={`${formatNumber(amount, 1)} ${food.unit} · ${formatNutrient(
+                        "energy",
+                        ((food.nutrients.energy ?? 0) * amount) / 100,
+                      )}`}
+                    />
+                  </ListItemButton>
+                </ListItem>
+              ))}
+            </List>
+          )}
+        </Card>
+        <Button
+          variant="outlined"
+          fullWidth
+          startIcon={<AddRoundedIcon />}
+          onClick={() => setIsPicking(true)}
+          sx={{ mt: 1.5 }}
+        >
+          {texts.recipe.addIngredient}
+        </Button>
+
+        {ingredients.length > 0 && servings > 0 && (
+          <>
+            <SectionHeader title={texts.recipe.perServing} />
+            <Card>
+              <CardContent sx={{ pt: 0 }}>
+                <NutrientTable nutrients={perServing} />
+              </CardContent>
+            </Card>
+          </>
+        )}
+
+        <TextField
+          label={texts.recipe.note}
+          value={note}
+          onChange={(event) => setNote(event.target.value)}
+          multiline
+          minRows={3}
+          slotProps={{ htmlInput: { maxLength: 4000 } }}
+          sx={{ mt: 3 }}
+        />
+        {!isValid && (
+          <Typography variant="body2" color="text.secondary">
+            {texts.recipe.required}
+          </Typography>
+        )}
+        <Stack direction="row" spacing={1} sx={{ mt: 2 }}>
+          {original && (
+            <Button variant="outlined" size="large" onClick={() => setIsLogging(true)} sx={{ flex: 1 }}>
+              {texts.food.addToDiary}
+            </Button>
+          )}
+          <Button type="submit" variant="contained" size="large" disabled={!isValid} sx={{ flex: 1 }}>
+            {texts.common.save}
+          </Button>
+        </Stack>
         {original && (
-          <Button variant="outlined" size="large" onClick={() => setIsLogging(true)} sx={{ flex: 1 }}>
-            {texts.food.addToDiary}
+          <Button color="error" fullWidth onClick={() => setIsDeleting(true)} sx={{ mt: 1 }}>
+            {texts.common.delete}
           </Button>
         )}
-        <Button type="submit" variant="contained" size="large" disabled={!isValid} sx={{ flex: 1 }}>
-          {texts.common.save}
-        </Button>
-      </Stack>
-      {original && (
-        <Button color="error" fullWidth onClick={() => setIsDeleting(true)} sx={{ mt: 1 }}>
-          {texts.common.delete}
-        </Button>
-      )}
-
-    </form>
+      </form>
       {/* Outside the form, because submitting a sheet would also submit the recipe. */}
       <Dialog fullScreen open={isPicking} onClose={() => setIsPicking(false)}>
         <Toolbar sx={{ pt: "var(--safe-area-top)", px: 1, flexShrink: 0 }}>

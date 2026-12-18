@@ -1,7 +1,18 @@
-import { Box, Button, Stack, Table, TableBody, TableCell, TableHead, TableRow, Typography } from "@mui/material";
+import {
+  Box,
+  Button,
+  Stack,
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableRow,
+  Typography,
+} from "@mui/material";
 import { useEffect, useRef, useState, type PointerEvent, type ReactNode } from "react";
 import { formatNumber } from "../logic/format";
 import { texts } from "../translations/cs";
+import { axisTicks } from "./axis";
 
 export interface ChartPoint {
   key: string;
@@ -30,19 +41,6 @@ function useWidth() {
     return () => observer.disconnect();
   }, []);
   return { ref, width };
-}
-
-/** Round axis steps: 1, 2, 2.5 or 5 times a power of ten. */
-export function axisTicks(minimum: number, maximum: number, count = 4): number[] {
-  const span = Math.max(maximum - minimum, 1e-6);
-  const rough = span / count;
-  const power = 10 ** Math.floor(Math.log10(rough));
-  const step = ([1, 2, 2.5, 5, 10].find((factor) => factor * power >= rough) ?? 10) * power;
-  const ticks: number[] = [];
-  for (let tick = Math.floor(minimum / step) * step; tick < maximum + step * 0.999; tick += step) {
-    ticks.push(Number(tick.toFixed(6)));
-  }
-  return ticks;
 }
 
 interface ChartFrameProps {
@@ -227,7 +225,8 @@ export function LineChart({ points, color, name, target, format }: LineChartProp
   const top = ticks.at(-1)!;
   const plotHeight = chartHeight - margin.top - margin.bottom;
   const y = (value: number) => margin.top + plotHeight * (1 - (value - bottom) / (top - bottom));
-  const x = (position: number) => margin.left + 8 + position * Math.max(0, width - margin.left - margin.right - 16);
+  const x = (position: number) =>
+    margin.left + 8 + position * Math.max(0, width - margin.left - margin.right - 16);
   const line = points.map((point, index) => `${x(point.position)},${y(values[index])}`).join(" ");
   const last = points.length - 1;
 

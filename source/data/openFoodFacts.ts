@@ -68,7 +68,10 @@ const ethanolDensity = 0.789;
 const categoryRules: [string[], FoodCategory][] = [
   [["en:meals", "en:pizzas", "en:soups", "en:sandwiches"], "dishes"],
   [["en:seafood", "en:fishes"], "fish"],
-  [["en:meats", "en:meats-and-their-products", "en:sausages", "en:hams", "en:prepared-meats"], "meatAndSausages"],
+  [
+    ["en:meats", "en:meats-and-their-products", "en:sausages", "en:hams", "en:prepared-meats"],
+    "meatAndSausages",
+  ],
   [["en:snacks", "en:sweet-snacks", "en:confectioneries", "en:desserts", "en:chocolates"], "sweets"],
   [["en:dairies", "en:cheeses", "en:milks", "en:yogurts", "en:eggs"], "dairy"],
   [["en:breads", "en:pastries", "en:viennoiseries"], "bakery"],
@@ -76,7 +79,10 @@ const categoryRules: [string[], FoodCategory][] = [
   [["en:condiments", "en:sauces", "en:spices", "en:fats"], "spices"],
   [["en:fruits", "en:fruits-based-foods"], "fruit"],
   [["en:vegetables", "en:vegetables-based-foods"], "vegetables"],
-  [["en:cereals-and-potatoes", "en:pastas", "en:rices", "en:legumes", "en:breakfast-cereals", "en:nuts"], "dryGoods"],
+  [
+    ["en:cereals-and-potatoes", "en:pastas", "en:rices", "en:legumes", "en:breakfast-cereals", "en:nuts"],
+    "dryGoods",
+  ],
 ];
 
 function numberOf(value: unknown): number | null {
@@ -132,7 +138,9 @@ export function foodFromProduct(product: OpenFoodFactsProduct): Food | null {
   const category = categoryOf(product.categories_tags ?? []);
   const unitText = (product.product_quantity_unit ?? "").toLowerCase();
   const isLiquid =
-    unitText === "ml" || product.nutrition_data_per === "100ml" || /\d\s*(ml|cl|l)\b/i.test(product.quantity ?? "");
+    unitText === "ml" ||
+    product.nutrition_data_per === "100ml" ||
+    /\d\s*(ml|cl|l)\b/i.test(product.quantity ?? "");
   const portions: Portion[] = [];
   const serving = numberOf(product.serving_quantity);
   if (serving && serving <= 2000) {
@@ -175,7 +183,10 @@ async function searchOnce(query: string, signal?: AbortSignal): Promise<Food[]> 
 }
 
 export async function searchProducts(query: string, signal?: AbortSignal): Promise<Food[]> {
-  const words = query.replace(/[^\p{L}\p{N}%,. ]+/gu, " ").split(/\s+/).filter(Boolean);
+  const words = query
+    .replace(/[^\p{L}\p{N}%,. ]+/gu, " ")
+    .split(/\s+/)
+    .filter(Boolean);
   if (words.length === 0) {
     return [];
   }

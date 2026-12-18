@@ -5,7 +5,12 @@ import { PageLoading } from "../components/PageLoading";
 import { useDay, type Day } from "../database/hooks";
 import { dayTitle, isDateText, today } from "../logic/dates";
 import { formatNumber, formatNutrient } from "../logic/format";
-import { nutrientDefinitions, nutrientGroups, type NutrientDefinition, type NutrientKey } from "../logic/nutrients";
+import {
+  nutrientDefinitions,
+  nutrientGroups,
+  type NutrientDefinition,
+  type NutrientKey,
+} from "../logic/nutrients";
 import { texts } from "../translations/cs";
 
 const reliableCoverage = 0.8;

@@ -32,7 +32,12 @@ export const activityLevels: { key: ActivityLevel; title: string; description: s
   { key: "light", title: "Lehká", description: "Procházky nebo cvičení 1–3× týdně", factor: 1.375 },
   { key: "moderate", title: "Střední", description: "Cvičení 3–5× týdně", factor: 1.55 },
   { key: "high", title: "Vysoká", description: "Cvičení 6–7× týdně", factor: 1.725 },
-  { key: "veryHigh", title: "Velmi vysoká", description: "Fyzická práce nebo dvoufázové tréninky", factor: 1.9 },
+  {
+    key: "veryHigh",
+    title: "Velmi vysoká",
+    description: "Fyzická práce nebo dvoufázové tréninky",
+    factor: 1.9,
+  },
 ];
 
 export const aims: { key: Aim; title: string; icon: string }[] = [

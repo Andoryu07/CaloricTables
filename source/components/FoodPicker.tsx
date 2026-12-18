@@ -196,7 +196,12 @@ export function FoodPicker({ onPick, onQuickEntry, hiddenFoodId, canCreateFoods 
       {(onQuickEntry || canCreateFoods) && (
         <Stack direction="row" spacing={1} sx={{ mt: 1.5 }}>
           {onQuickEntry && (
-            <Button variant="outlined" startIcon={<BoltRoundedIcon />} onClick={onQuickEntry} sx={{ flex: 1 }}>
+            <Button
+              variant="outlined"
+              startIcon={<BoltRoundedIcon />}
+              onClick={onQuickEntry}
+              sx={{ flex: 1 }}
+            >
               {texts.addFood.quick}
             </Button>
           )}
@@ -336,7 +341,9 @@ export function FoodList({ foods, uses, onPick }: FoodListProps) {
               <StarRoundedIcon fontSize="small" sx={{ color: "warning.main", mr: 0.5 }} />
             )}
             <Box sx={{ textAlign: "right", pl: 1, flexShrink: 0 }}>
-              <Typography sx={{ fontWeight: 650 }}>{formatNutrient("energy", food.nutrients.energy ?? 0)}</Typography>
+              <Typography sx={{ fontWeight: 650 }}>
+                {formatNutrient("energy", food.nutrients.energy ?? 0)}
+              </Typography>
               <Typography variant="caption" color="text.secondary">
                 100 {food.unit}
               </Typography>

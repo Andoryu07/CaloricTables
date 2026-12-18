@@ -15,9 +15,7 @@ export function formatNutrient(key: NutrientKey, value: number, withUnit = true)
 }
 
 export function formatWater(milliliters: number): string {
-  return milliliters >= 1000
-    ? `${formatNumber(milliliters / 1000, 2)} l`
-    : `${formatNumber(milliliters)} ml`;
+  return milliliters >= 1000 ? `${formatNumber(milliliters / 1000, 2)} l` : `${formatNumber(milliliters)} ml`;
 }
 
 /** Reads a number typed with a Czech decimal comma; returns null for anything else. */

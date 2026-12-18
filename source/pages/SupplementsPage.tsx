@@ -1,6 +1,16 @@
 import AddRoundedIcon from "@mui/icons-material/AddRounded";
 import ChevronRightRoundedIcon from "@mui/icons-material/ChevronRightRounded";
-import { Button, Card, CardContent, List, ListItemAvatar, ListItemButton, ListItemText, Stack, Typography } from "@mui/material";
+import {
+  Button,
+  Card,
+  CardContent,
+  List,
+  ListItemAvatar,
+  ListItemButton,
+  ListItemText,
+  Stack,
+  Typography,
+} from "@mui/material";
 import { useLiveQuery } from "dexie-react-hooks";
 import { useState } from "react";
 import { ConfirmationDialog } from "../components/ConfirmationDialog";
@@ -39,7 +49,11 @@ export function SupplementsPage() {
                     : texts.supplements.doneOf(doneCount, doses.length)}
                 </Typography>
               </Stack>
-              <Meter share={doneCount / doses.length} color="var(--color-energy)" label={texts.supplements.today} />
+              <Meter
+                share={doneCount / doses.length}
+                color="var(--color-energy)"
+                label={texts.supplements.today}
+              />
             </CardContent>
             <SupplementChecklist date={date} doses={doses} />
           </Card>

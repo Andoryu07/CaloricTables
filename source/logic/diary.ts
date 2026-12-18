@@ -84,9 +84,7 @@ export function groupByDate<Item extends { date: DateText }>(items: Item[]): Map
 }
 
 export function recipeWeight(recipe: Pick<Recipe, "ingredients" | "cookedWeight">): number {
-  return (
-    recipe.cookedWeight ?? recipe.ingredients.reduce((sum, ingredient) => sum + ingredient.amount, 0)
-  );
+  return recipe.cookedWeight ?? recipe.ingredients.reduce((sum, ingredient) => sum + ingredient.amount, 0);
 }
 
 export function recipeTotal(recipe: Pick<Recipe, "ingredients">): Nutrients {

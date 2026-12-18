@@ -44,7 +44,14 @@ export function QuickEntrySheet({ onSave, onClose }: QuickEntrySheetProps) {
       onClose={onClose}
       title={texts.quick.title}
       actions={
-        <Button type="submit" form="quickEntryForm" variant="contained" size="large" fullWidth disabled={!isValid}>
+        <Button
+          type="submit"
+          form="quickEntryForm"
+          variant="contained"
+          size="large"
+          fullWidth
+          disabled={!isValid}
+        >
           {texts.food.addToDiary}
         </Button>
       }

@@ -67,7 +67,10 @@ export function AddFoodPage() {
             />
           ))}
       </div>
-      <FoodPicker onPick={(food, isScanned) => void pick(food, isScanned)} onQuickEntry={() => setIsQuickOpen(true)} />
+      <FoodPicker
+        onPick={(food, isScanned) => void pick(food, isScanned)}
+        onQuickEntry={() => setIsQuickOpen(true)}
+      />
       {choice && (
         <FoodAmountSheet
           key={choice.food.id}

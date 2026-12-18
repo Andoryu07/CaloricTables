@@ -12,7 +12,12 @@ export const supplementTemplates: SupplementTemplate[] = [
   { name: "Vitamin D3", icon: "☀️", dose: "1 kapsle (1000 IU)", nutrients: { vitaminD: 25 } },
   { name: "Vitamin C", icon: "🍊", dose: "1 tableta (500 mg)", nutrients: { vitaminC: 500 } },
   { name: "Hořčík", icon: "🧲", dose: "1 tableta (200 mg)", nutrients: { magnesium: 200 } },
-  { name: "Omega-3", icon: "🐟", dose: "1 kapsle (1 g rybího oleje)", nutrients: { omega3: 0.3, fat: 1, energy: 9 } },
+  {
+    name: "Omega-3",
+    icon: "🐟",
+    dose: "1 kapsle (1 g rybího oleje)",
+    nutrients: { omega3: 0.3, fat: 1, energy: 9 },
+  },
   { name: "Zinek", icon: "🛡️", dose: "1 tableta (15 mg)", nutrients: { zinc: 15 } },
   { name: "Železo", icon: "🩸", dose: "1 tableta (14 mg)", nutrients: { iron: 14 } },
   { name: "Vitamin B12", icon: "🔴", dose: "1 tableta (100 µg)", nutrients: { vitaminB12: 100 } },

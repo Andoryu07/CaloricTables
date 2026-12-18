@@ -124,7 +124,14 @@ function ActivitySheet({ date, weightKg, onClose }: ActivitySheetProps) {
       onClose={onClose}
       title={texts.activity.add}
       actions={
-        <Button type="submit" form="activityForm" variant="contained" size="large" fullWidth disabled={!isValid}>
+        <Button
+          type="submit"
+          form="activityForm"
+          variant="contained"
+          size="large"
+          fullWidth
+          disabled={!isValid}
+        >
           {texts.common.add}
         </Button>
       }
@@ -167,12 +174,7 @@ function ActivitySheet({ date, weightKg, onClose }: ActivitySheetProps) {
             }}
             isInteger
           />
-          <NumberField
-            label={texts.activity.energy}
-            value={shownEnergy}
-            onChange={setEnergyText}
-            isInteger
-          />
+          <NumberField label={texts.activity.energy} value={shownEnergy} onChange={setEnergyText} isInteger />
         </Stack>
         {kind && (
           <Typography variant="body2" color="text.secondary">

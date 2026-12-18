@@ -18,9 +18,22 @@ import { useMessage } from "../components/MessageContext";
 import { NumberField } from "../components/NumberField";
 import { PageLoading } from "../components/PageLoading";
 import { categoryEmoji, categoryNames } from "../data/categories";
-import { database, foodCategories, newId, type Food, type FoodCategory, type FoodUnit } from "../database/database";
+import {
+  database,
+  foodCategories,
+  newId,
+  type Food,
+  type FoodCategory,
+  type FoodUnit,
+} from "../database/database";
 import { numberToInput, parseNumber } from "../logic/format";
-import { nutrientByKey, nutrientDefinitions, nutrientKeys, type NutrientKey, type Nutrients } from "../logic/nutrients";
+import {
+  nutrientByKey,
+  nutrientDefinitions,
+  nutrientKeys,
+  type NutrientKey,
+  type Nutrients,
+} from "../logic/nutrients";
 import { texts } from "../translations/cs";
 
 const labelKeys: NutrientKey[] = [
@@ -198,7 +211,12 @@ function FoodEditor({ original, initial, barcode: initialBarcode }: FoodEditorPr
           <Box sx={{ display: "grid", gridTemplateColumns: "1fr 1fr", columnGap: 1 }}>
             {labelKeys.map(nutrientField)}
           </Box>
-          <Button fullWidth onClick={() => setIsExpanded(!isExpanded)} aria-expanded={isExpanded} sx={{ mt: 1 }}>
+          <Button
+            fullWidth
+            onClick={() => setIsExpanded(!isExpanded)}
+            aria-expanded={isExpanded}
+            sx={{ mt: 1 }}
+          >
             {texts.foodEditor.other}
           </Button>
           <Collapse in={isExpanded} unmountOnExit>

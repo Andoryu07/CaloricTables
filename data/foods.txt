@@ -1,0 +1,591 @@
+# Built-in foods. One food per line: name | source | icon | portions | search words
+# Source: a USDA number, "=Name" for a copy of another food, or a recipe "number:grams + ... > cooked weight".
+# Values after "!" replace the USDA ones with typical Czech label values (per 100 g or ml).
+
+[fruit]
+Jablko | 9003 | 🍎 | kus 170, malé 120, velké 220
+Banán | 9040 | 🍌 | kus bez slupky 120, malý 90, velký 140
+Hruška | 9252 | 🍐 | kus 180
+Pomeranč | 9200 | 🍊 | kus bez slupky 150
+Mandarinka | 9218 | 🍊 | kus bez slupky 75
+Citron | 9150 | 🍋 | kus bez slupky 60, plátek 8
+Citronová šťáva | 9152 | 🍋 | lžíce 15
+Limetková šťáva | 9160 | 🍋 | lžíce 15
+Grapefruit | 9111 | 🍊 | kus bez slupky 250
+Pomelo | 9295 | 🍊 | porce 200
+Kiwi | 9148 | 🥝 | kus 75
+Jahody | 9316 | 🍓 | hrst 100, kus 12
+Maliny | 9302 | 🫐 | hrst 60, vanička 125
+Borůvky | 9050 | 🫐 | hrst 60, vanička 125
+Ostružiny | 9042 | 🫐 | hrst 60
+Rybíz černý | 9083 | 🫐 | hrst 60
+Rybíz červený | 9084 | 🍒 | hrst 60
+Angrešt | 9107 | 🍇 | hrst 80
+Třešně | 9070 | 🍒 | hrst 100, kus 8
+Višně | 9063 | 🍒 | hrst 100
+Meruňka | 9021 | 🍑 | kus 45
+Broskev | 9236 | 🍑 | kus 150
+Nektarinka | 9191 | 🍑 | kus 140
+Švestka | 9279 | 🍇 | kus 35 | slíva
+Hroznové víno | 9132 | 🍇 | hrst 100 | hrozny
+Vodní meloun | 9326 | 🍉 | plátek 280
+Žlutý meloun | 9181 | 🍈 | plátek 150 | cantaloupe
+Ananas | 9266 | 🍍 | plátek 80
+Mango | 9176 | 🥭 | kus bez pecky 200
+Papája | 9226 | 🥭 | porce 150
+Avokádo | 9037 | 🥑 | kus bez pecky 140, půlka 70
+Granátové jablko | 9286 | 🍎 | zrníčka z kusu 150
+Fíky čerstvé | 9089 | 🍑 | kus 50
+Liči | 9164 | 🍒 | kus 10
+Kaki | 9263 | 🍅 | kus 165 | persimon
+Kdoule | 9296 | 🍐 | kus 90
+Maracuja | 9231 | 🍈 | kus 18 | mučenka
+Bezinky | 9088 | 🍇 | hrst 60
+Rebarbora | 9307 | 🥬 | řapík 50
+Datle sušené | 9087 | 🌴 | kus 8
+Datle medjool | 9421 | 🌴 | kus 24
+Rozinky | 9298 | 🍇 | hrst 30, lžíce 10
+Sušené švestky | 9291 | 🍇 | kus 9
+Sušené meruňky | 9032 | 🍑 | kus 8
+Sušené fíky | 9094 | 🍑 | kus 9
+Sušené brusinky | 9079 | 🍒 | lžíce 10, hrst 30 | klikva
+Banánové chipsy | 19400 | 🍌 | hrst 30
+Ananas v kompotu | 9268 | 🍍 | kolečko 45
+Broskve v kompotu | 9241 | 🍑 | půlka 60
+Jablečné pyré bez cukru | 9019 | 🍎 | kapsička 100 | přesnídávka
+
+[vegetables]
+Rajče | 11529 | 🍅 | kus 120, cherry 15 | rajčata
+Okurka salátová | 11205 | 🥒 | kus 350, čtvrtka 90
+Paprika červená | 11821 | 🫑 | kus 150
+Paprika zelená | 11333 | 🫑 | kus 150
+Paprika žlutá | 11951 | 🫑 | kus 150
+Mrkev | 11124 | 🥕 | kus 70
+Mrkev vařená | 11125 | 🥕 | porce 120
+Brambory syrové | 11352 | 🥔 | kus 150
+Brambory vařené | 11367 | 🥔 | kus 110, porce 250
+Brambory vařené ve slupce | 11365 | 🥔 | kus 110, porce 250
+Brambory pečené | 11674 | 🥔 | kus 150, porce 250
+Batát syrový | 11507 | 🍠 | kus 200 | sladké brambory
+Batát pečený | 11508 | 🍠 | kus 150, porce 200 | sladké brambory
+Cibule | 11282 | 🧅 | kus 90
+Jarní cibulka | 11291 | 🧅 | kus 15
+Česnek | 11215 | 🧄 | stroužek 4
+Pórek | 11246 | 🥬 | kus 150
+Pažitka | 11156 | 🌿 | lžíce 3
+Petrželka | 11297 | 🌿 | lžíce 4
+Kopr čerstvý | 2045 | 🌿 | lžíce 3
+Bazalka čerstvá | 2044 | 🌿 | lžíce 3
+Koriandr čerstvý | 11165 | 🌿 | lžíce 3
+Petržel kořen | 11298 | 🥕 | kus 80 | pastinák
+Celer bulvový | 11141 | 🥔 | porce 100
+Celer řapíkatý | 11143 | 🥬 | řapík 40
+Brokolice | 11090 | 🥦 | porce 150
+Brokolice vařená | 11091 | 🥦 | porce 150
+Květák | 11135 | 🥦 | porce 150
+Květák vařený | 11136 | 🥦 | porce 150
+Bílé zelí | 11109 | 🥬 | porce 100
+Červené zelí | 11112 | 🥬 | porce 100
+Čínské zelí | 11119 | 🥬 | porce 100
+Pak choi | 11116 | 🥬 | porce 100
+Kysané zelí | 11439 | 🥬 | porce 150
+Růžičková kapusta | 11098 | 🥬 | porce 150
+Kadeřávek | 11233 | 🥬 | hrst 25 | kapusta kale
+Kedlubna | 11241 | 🥬 | kus 200
+Ředkvičky | 11429 | 🌱 | kus 10, svazek 120
+Špenát čerstvý | 11457 | 🥬 | hrst 30
+Špenát vařený | 11458 | 🥬 | porce 150
+Hlávkový salát | 11250 | 🥬 | porce 50
+Ledový salát | 11252 | 🥬 | porce 80
+Rukola | 11959 | 🥬 | hrst 20
+Mangold | 11147 | 🥬 | hrst 30
+Cuketa | 11477 | 🥒 | kus 250
+Lilek | 11209 | 🍆 | kus 300
+Dýně | 11422 | 🎃 | porce 150
+Dýně máslová | 11485 | 🎃 | porce 150
+Chřest | 11011 | 🌱 | stonek 18
+Fenykl | 11957 | 🥬 | hlíza 230
+Kukuřice čerstvá | 11167 | 🌽 | klas 100
+Kukuřice v konzervě | 11172 | 🌽 | porce 80, plechovka 285
+Hrášek | 11304 | 🫛 | porce 100
+Hrášek mražený | 11312 | 🫛 | porce 100
+Hrášek vařený | 11313 | 🫛 | porce 100
+Zelené fazolky | 11052 | 🫛 | porce 100
+Zelené fazolky vařené | 11053 | 🫛 | porce 120
+Červená řepa syrová | 11080 | 🥕 | kus 120
+Červená řepa vařená | 11081 | 🥕 | kus 100
+Žampiony | 11260 | 🍄 | kus 15, porce 100
+Žampiony vařené | 11261 | 🍄 | porce 100
+Houby shiitake | 11238 | 🍄 | porce 100
+Zázvor | 11216 | 🥕 | lžička 3
+Jalapeño | 11979 | 🌶️ | kus 14
+Mungo klíčky | 11043 | 🌱 | hrst 50
+Rajčata loupaná v plechovce | 11531 | 🥫 | plechovka 400, porce 130
+Rajčatový protlak | 11546 | 🥫 | lžíce 16
+Rajčatové pyré | 11547 | 🥫 | porce 125 | passata
+Okurky sterilované | 11940!energy=34,carbohydrates=7,sugars=6.5,proteins=0.6,fat=0.2,fiber=1,salt=1.2 | 🥒 | kus 30 | nakládané znojemské
+Kvašené okurky | 11937 | 🥒 | kus 60 | kvašáky
+Olivy zelené | 9195 | 🫒 | kus 4
+Olivy černé | 9193 | 🫒 | kus 4
+Kapary | 2054 | 🫒 | lžíce 9
+
+[meatAndSausages]
+Kuřecí prsa syrová | 5062 | 🍗 | porce 150, kus 180
+Kuřecí prsa pečená | 5064 | 🍗 | porce 120
+Kuřecí stehno syrové s kůží | 5075 | 🍗 | kus 250
+Kuřecí stehno pečené s kůží | 5078 | 🍗 | kus bez kosti 130
+Kuřecí stehenní řízek syrový | 5096 | 🍗 | kus 110
+Kuřecí stehenní řízek pečený | 5098 | 🍗 | kus 90
+Kuřecí křídla syrová | 5100 | 🍗 | kus bez kosti 45
+Kuřecí křídla pečená | 5103 | 🍗 | kus bez kosti 35
+Kuře pečené s kůží | 5009 | 🍗 | porce 150
+Kuřecí mleté maso | 5332 | 🍗 | porce 125
+Kuřecí játra syrová | 5027 | 🍗 | porce 150
+Kuřecí játra dušená | 5028 | 🍗 | porce 120
+Kuřecí srdíčka | 5025 | 🍗 | porce 120
+Krůtí prsa syrová | 5219 | 🦃 | porce 150
+Krůtí prsa pečená | 5220 | 🦃 | porce 120
+Krůtí mleté maso | 5305 | 🦃 | porce 125
+Kachna syrová s kůží | 5139 | 🦆 | porce 200
+Kachna pečená s kůží | 5140 | 🦆 | porce 180
+Husa pečená s kůží | 5147 | 🦆 | porce 180
+Hovězí zadní syrové | 23584 | 🥩 | porce 150 | hovězí maso
+Hovězí plec dušená | 23090 | 🥩 | porce 120 | hovězí maso dušené
+Hovězí svíčková syrová | 23628 | 🥩 | steak 200
+Hovězí steak rump syrový | 23629 | 🥩 | steak 200
+Hovězí hrudí | 13023 | 🥩 | porce 150
+Hovězí mleté 5 % tuku | 23557 | 🥩 | porce 125
+Hovězí mleté 10 % tuku | 23562 | 🥩 | porce 125
+Hovězí mleté 20 % tuku | 23572 | 🥩 | porce 125
+Hovězí játra | 13325 | 🥩 | porce 120
+Hovězí jazyk | 13339 | 🥩 | porce 120
+Dršťky | 13341 | 🥩 | porce 120
+Telecí maso syrové | 17090 | 🥩 | porce 150
+Vepřová panenka syrová | 10060 | 🥩 | porce 150
+Vepřová panenka pečená | 10061 | 🥩 | porce 120
+Vepřová kotleta syrová | 10224 | 🥩 | kus 150 | pečeně
+Vepřová pečeně libová syrová | 10225 | 🥩 | porce 150 | kýta
+Vepřová plec syrová | 10074 | 🥩 | porce 150
+Vepřová plec pečená | 10076 | 🥩 | porce 120 | vepřová pečeně
+Vepřový bůček syrový | 10005 | 🥓 | porce 100
+Vepřová žebra dušená | 10089 | 🍖 | porce bez kosti 200
+Vepřové mleté maso | 10219 | 🥩 | porce 125
+Vepřová játra | 10110 | 🥩 | porce 120
+Jehněčí kýta syrová | 17014 | 🥩 | porce 150
+Jehněčí mleté | 17224 | 🥩 | porce 125
+Králík syrový | 17177 | 🐇 | porce 150
+Králík pečený | 17178 | 🐇 | porce 120
+Zvěřina syrová | 17164 | 🦌 | porce 150 | srnčí jelení
+Zvěřina pečená | 17165 | 🦌 | porce 120 | srnčí jelení
+Šunka vepřová | 7028!energy=108,proteins=19,fat=3,saturatedFat=1.1,carbohydrates=1,sugars=0.8,fiber=0,salt=2.2 | 🍖 | plátek 20 | šunka nejvyšší jakosti
+Šunka krůtí | 7046 | 🍖 | plátek 20
+Kuřecí šunka | 7935 | 🍖 | plátek 20
+Slanina | 10123 | 🥓 | plátek 15 | špek
+Anglická slanina opečená | 10862 | 🥓 | plátek 8
+Párky | 7950 | 🌭 | nožička 50, pár 100 | párek vídeňský
+Drůbeží párky | 7024 | 🌭 | nožička 50, pár 100
+Špekáček | 7038 | 🌭 | kus 80 | buřt
+Klobása | 7059 | 🌭 | kus 150, kousek 50
+Bílá klobása | 7013 | 🌭 | kus 100 | vinná
+Chorizo | 7019 | 🌭 | plátek 5
+Salám měkký | 7008 | 🍖 | plátek 12 | gothaj junior točený
+Salám Vysočina | 7072!energy=440,proteins=20,fat=40,saturatedFat=15.5,carbohydrates=1,sugars=0.5,fiber=0,salt=3.6 | 🍖 | plátek 5 | trvanlivý salám poličan herkules
+Lovecký salám | 7078!energy=463,proteins=23,fat=41,saturatedFat=16,carbohydrates=0.5,sugars=0.5,fiber=0,salt=4 | 🍖 | plátek 5
+Mortadella | 7050 | 🍖 | plátek 12
+Pepperoni salám | 7057 | 🍖 | plátek 3
+Játrová paštika | 7055 | 🥫 | porce 30, konzerva 75
+Játrovka | 7041 | 🥫 | porce 40
+Jelito | 7005!energy=290,proteins=11,fat=22,saturatedFat=8.5,carbohydrates=12,sugars=0.5,fiber=1,salt=1.8 | 🌭 | kus 150
+Jitrnice | 7041!energy=270,proteins=12,fat=20,saturatedFat=7.5,carbohydrates=10,sugars=0.5,fiber=0.8,salt=1.8 | 🌭 | kus 150
+Tlačenka | 7040!energy=230,proteins=16,fat=18,saturatedFat=6.5,carbohydrates=1,sugars=0.3,fiber=0,salt=2 | 🍖 | plátek 60
+
+[fish]
+Losos syrový | 15236 | 🐟 | filet 150
+Losos pečený | 15237 | 🐟 | filet 130
+Losos uzený | 15077 | 🐟 | plátek 25, porce 50
+Pstruh syrový | 15240 | 🐟 | kus 200
+Pstruh pečený | 15241 | 🐟 | kus 180
+Kapr syrový | 15008 | 🐟 | podkova 180
+Kapr pečený | 15009 | 🐟 | porce 150
+Treska syrová | 15015 | 🐟 | filet 150
+Treska pečená | 15016 | 🐟 | filet 130
+Aljašská treska syrová | 15066 | 🐟 | filet 130 | filé
+Tilápie | 15261 | 🐟 | filet 120
+Štika | 15062 | 🐟 | porce 150
+Makrela syrová | 15046 | 🐟 | porce 150
+Makrela pečená | 15047 | 🐟 | porce 120
+Makrela uzená | 15047!salt=2 | 🐟 | porce 100
+Sleď nakládaný | 15041 | 🐟 | kus 80 | zavináč
+Sardinky v oleji | 15088 | 🥫 | kus 20, konzerva 90
+Tuňák ve vlastní šťávě | 15121 | 🥫 | konzerva 130
+Tuňák v oleji | 15119 | 🥫 | konzerva 130
+Krevety | 15149 | 🦐 | porce 100
+Krevety vařené | 15151 | 🦐 | porce 100
+Slávky | 15164 | 🦪 | porce 100 | mušle
+Kalamáry | 15175 | 🦑 | porce 120 | oliheň
+
+[dairy]
+Mléko plnotučné 3,5 % | 1077!vitaminD=0.1 | 🥛 | sklenice 250, hrnek 200 | ml
+Mléko polotučné 1,5 % | 1079!energy=47,fat=1.5,saturatedFat=1,vitaminD=0.1,vitaminA=20 | 🥛 | sklenice 250, hrnek 200 | ml
+Mléko odtučněné 0,5 % | 1085!energy=37,fat=0.5,saturatedFat=0.3,vitaminD=0,vitaminA=5 | 🥛 | sklenice 250, hrnek 200 | ml
+Kozí mléko | 1106!vitaminD=0.1 | 🥛 | sklenice 250 | ml
+Kakaové mléko | 1102!vitaminD=0.1 | 🥛 | sklenice 250 | ml
+Podmáslí | 1088 | 🥛 | sklenice 250 | ml
+Kefír | 1289!energy=50,proteins=3.4,fat=1.5,saturatedFat=1,carbohydrates=4.6,sugars=4.6,fiber=0,vitaminD=0.1,vitaminA=20 | 🥛 | sklenice 250, kelímek 500 | ml
+Acidofilní mléko | 1077!energy=61,proteins=3.3,fat=3.6,saturatedFat=2.2,carbohydrates=4.5,sugars=4.5,vitaminD=0.1 | 🥛 | sklenice 250 | ml
+Bílý jogurt 3 % | 1116 | 🥣 | kelímek 150, lžíce 20
+Bílý jogurt nízkotučný | 1117 | 🥣 | kelímek 150, lžíce 20
+Řecký jogurt 0 % | 1256 | 🥣 | kelímek 140, lžíce 20
+Řecký jogurt 5 % | 1256!energy=95,proteins=8.5,fat=5,saturatedFat=3.4,carbohydrates=4,sugars=4 | 🥣 | kelímek 140, lžíce 20
+Ovocný jogurt | 1117!energy=92,proteins=3.3,fat=2.6,saturatedFat=1.7,carbohydrates=13.5,sugars=13,fiber=0.2 | 🥣 | kelímek 150
+Skyr přírodní | 1256!energy=62,proteins=11,fat=0.2,saturatedFat=0.1,carbohydrates=4,sugars=4 | 🥣 | kelímek 140
+Skyr ovocný | 1256!energy=76,proteins=9.5,fat=0.2,saturatedFat=0.1,carbohydrates=9,sugars=8.8 | 🥣 | kelímek 140
+Tvaroh odtučněný | 1015!energy=68,proteins=12.5,fat=0.3,saturatedFat=0.2,carbohydrates=3.8,sugars=3.8,salt=0.1 | 🥣 | vanička 250, porce 125
+Tvaroh polotučný | 1015!energy=98,proteins=11,fat=4.3,saturatedFat=2.8,carbohydrates=3.7,sugars=3.7,salt=0.1 | 🥣 | vanička 250, porce 125
+Tvaroh tučný | 1012!energy=137,proteins=9.5,fat=9.5,saturatedFat=6.2,carbohydrates=3.4,sugars=3.4,salt=0.1 | 🥣 | vanička 250, porce 125
+Tvaroh tvrdý na strouhání | 1015!energy=122,proteins=27,fat=0.8,saturatedFat=0.5,carbohydrates=1.6,sugars=1.6,salt=0.1 | 🧀 | porce 50
+Cottage | 1015 | 🥣 | kelímek 180, lžíce 25 | cottage cheese
+Eidam 30 % | 1018!energy=262,proteins=28.5,fat=16,saturatedFat=10.5,carbohydrates=1,sugars=0.5,salt=1.8 | 🧀 | plátek 20, porce 50
+Eidam 45 % | 1018!energy=340,proteins=25,fat=26.5,saturatedFat=17.5,carbohydrates=0.5,sugars=0.5,salt=1.7 | 🧀 | plátek 20, porce 50
+Gouda | 1022 | 🧀 | plátek 20
+Čedar | 1009 | 🧀 | plátek 20 | cheddar
+Ementál | 1040 | 🧀 | plátek 20
+Hermelín | 1007!energy=311,proteins=18,fat=26,saturatedFat=17,carbohydrates=0.5,sugars=0.5,salt=1.6 | 🧀 | kus 120, plátek 20
+Brie | 1006 | 🧀 | porce 30
+Niva | 1004 | 🧀 | porce 30 | plísňový sýr modrý
+Mozzarella | 1026 | 🧀 | kulička 125, plátek 20
+Mozzarella light | 1028 | 🧀 | kulička 125, plátek 20
+Parmazán | 1033 | 🧀 | lžíce strouhaného 7, porce 20
+Balkánský sýr | 1019 | 🧀 | porce 50 | feta
+Kozí sýr čerstvý | 1159 | 🧀 | porce 30
+Ricotta | 1036 | 🧀 | porce 60
+Mascarpone | 1017!energy=405,proteins=4.5,fat=41,saturatedFat=28,carbohydrates=4,sugars=4,salt=0.1 | 🧀 | lžíce 25
+Čerstvý smetanový sýr | 1017!energy=250,proteins=7,fat=23.5,saturatedFat=15.5,carbohydrates=3,sugars=3,salt=0.9 | 🧀 | lžíce 20, porce 30 | lučina žervé
+Tavený sýr | 1044!energy=240,proteins=10,fat=20,saturatedFat=13,carbohydrates=5.5,sugars=5,salt=2 | 🧀 | trojúhelníček 17, kelímek 150
+Olomoucké tvarůžky | 1015!energy=127,proteins=28.5,fat=0.6,saturatedFat=0.4,carbohydrates=1.5,sugars=0.5,salt=4.8 | 🧀 | kolečko 15 | syrečky
+Smetana na vaření 12 % | 1049!energy=134,proteins=3,fat=12,saturatedFat=7.6,carbohydrates=4,sugars=4 | 🥛 | lžíce 15, kelímek 200 | ml
+Smetana ke šlehání 31 % | 1052 | 🥛 | lžíce 15, kelímek 200 | ml
+Šlehačka ve spreji | 1054 | 🍦 | porce 20
+Zakysaná smetana 15 % | 1056!energy=163,proteins=2.8,fat=15,saturatedFat=9.7,carbohydrates=4,sugars=4 | 🥣 | lžíce 20, kelímek 180 | kysaná
+Kondenzované mléko slazené | 1095 | 🥛 | lžíce 20 | salko
+Máslo | 1145 | 🧈 | lžička 5, lžíce 12, na chléb 10
+Přepuštěné máslo | 1003 | 🧈 | lžíce 12 | ghí
+Vejce | 1123 | 🥚 | kus M 53, kus L 60
+Vejce vařené | 1129 | 🥚 | kus 53
+Vejce smažené | 1128 | 🍳 | kus 50 | volské oko
+Míchaná vejce | 1132 | 🍳 | ze 2 vajec 120, ze 3 vajec 180
+Vaječný bílek | 1124 | 🥚 | kus 35
+Vaječný žloutek | 1125 | 🥚 | kus 18
+Křepelčí vejce | 1140 | 🥚 | kus 9
+
+[bakery]
+Rohlík | 20481:1000 + 4582:40 + 19335:10 + 2047:18 + 18375:12 > 1420 | 🥖 | kus 43, velký 60 | tukový
+Houska | 20481:1000 + 4582:35 + 19335:10 + 2047:18 + 18375:12 > 1420 | 🥖 | kus 50
+Chléb konzumní | 20481:600 + 20064:400 + 2047:18 + 18375:8 > 1480 | 🍞 | krajíc 60, půlkrajíc 30 | šumava kmínový
+Chléb žitný | 20064:850 + 20481:150 + 2047:18 + 18375:6 > 1550 | 🍞 | krajíc 60
+Chléb celozrnný | 20080:700 + 20064:300 + 2047:17 + 18375:8 > 1500 | 🍞 | krajíc 60
+Chléb se semínky | 20080:450 + 20064:300 + 12036:70 + 12220:60 + 12014:40 + 2047:17 + 18375:8 > 1450 | 🍞 | krajíc 60 | vícezrnný slunečnicový
+Toastový chléb | 20481:1000 + 4582:40 + 19335:30 + 2047:17 + 18375:12 > 1560 | 🍞 | plátek 28
+Toastový chléb celozrnný | 20080:800 + 20481:200 + 4582:35 + 19335:25 + 2047:17 + 18375:12 > 1600 | 🍞 | plátek 28
+Veka | 20481:1000 + 4582:15 + 19335:8 + 2047:18 + 18375:12 > 1400 | 🥖 | plátek 15
+Bageta | 20481:1000 + 2047:19 + 18375:8 > 1370 | 🥖 | kus 250, čtvrtka 62
+Kaiserka | 20481:1000 + 4582:25 + 2047:18 + 18375:12 > 1400 | 🥯 | kus 60 | žemle
+Dalamánek | 20481:550 + 20064:350 + 20077:60 + 4582:15 + 2047:18 + 18375:12 > 1420 | 🥯 | kus 80 | graham
+Bulka na burger | 18350 | 🍔 | kus 50
+Pita chléb | 18041 | 🥙 | kus 60
+Tortilla pšeničná | 18364 | 🌯 | kus 62 | wrap
+Tortilla kukuřičná | 18363 | 🌮 | kus 30
+Žitný knäckebrot | 18216 | 🍘 | plátek 10 | křupavý chléb
+Strouhanka | 18079 | 🍞 | lžíce 10
+Croissant máslový | 18239 | 🥐 | kus 60
+Vánočka | 20481:1000 + 19335:150 + 1145:150 + 1123:100 + 1077:400 + 9298:100 + 12061:40 + 2047:10 + 18375:12 > 1750 | 🍞 | plátek 50 | mazanec
+Loupák | 20481:1000 + 19335:100 + 4610:100 + 1123:50 + 1077:450 + 2047:12 + 18375:12 > 1520 | 🥐 | kus 60 | makovka
+Kobliha s marmeládou | 20481:1000 + 19335:90 + 1145:80 + 1125:80 + 1077:500 + 4582:180 + 19297:300 + 2047:8 + 18375:14 > 2100 | 🍩 | kus 70 | kobližka
+Koláč tvarohový | 20481:500 + 19335:140 + 1145:120 + 1123:100 + 1077:200 + 1012:500 + 18375:8 + 2047:4 > 1450 | 🥧 | kus 80
+Koláč povidlový | 20481:500 + 19335:90 + 1145:110 + 1123:60 + 1077:220 + 9291:260 + 18375:8 + 2047:4 > 1150 | 🥧 | kus 80 | švestkový
+Koláč makový | 20481:500 + 19335:200 + 1145:110 + 1123:60 + 1077:420 + 2033:250 + 18375:8 + 2047:4 > 1380 | 🥧 | kus 80
+Buchta s tvarohem | =Koláč tvarohový | 🥐 | kus 80
+Buchta s povidly | =Koláč povidlový | 🥐 | kus 80
+Listový šáteček | 18337:500 + 19297:200 > 640 | 🥐 | kus 80
+Jablečný závin | 18354 | 🥧 | plátek 100 | štrúdl
+Bábovka | 20481:400 + 19335:220 + 1145:200 + 1123:200 + 1077:200 + 19165:20 + 18369:12 > 1120 | 🍰 | plátek 70
+Perník | 20481:400 + 19335:220 + 1077:350 + 4582:90 + 1123:100 + 19165:25 + 19297:80 + 18369:12 > 1130 | 🍰 | kousek 60
+Palačinky bez náplně | 20481:250 + 1077:500 + 1123:100 + 4582:40 + 19335:15 + 2047:2 > 800 | 🥞 | kus 65
+Palačinky s marmeládou | 20481:250 + 1077:500 + 1123:100 + 4582:40 + 19335:15 + 2047:2 + 19297:240 > 1040 | 🥞 | kus 90 | džem
+Lívance | 18293 | 🥞 | kus 40
+Vafle | 18367 | 🧇 | kus 75
+
+[dryGoods]
+Rýže bílá suchá | 20444 | 🍚 | porce 70
+Rýže bílá vařená | 20445 | 🍚 | porce 180 | jasmínová basmati
+Rýže natural suchá | 20036 | 🍚 | porce 70 | hnědá
+Rýže natural vařená | 20037 | 🍚 | porce 180 | hnědá
+Těstoviny suché | 20420 | 🍝 | porce 100 | špagety penne
+Těstoviny vařené | 20421 | 🍝 | porce 220 | špagety penne
+Těstoviny celozrnné suché | 20124 | 🍝 | porce 100
+Těstoviny celozrnné vařené | 20125 | 🍝 | porce 220
+Vaječné nudle vařené | 20110 | 🍜 | porce 150
+Rýžové nudle vařené | 20134 | 🍜 | porce 180
+Kuskus suchý | 20028 | 🍚 | porce 60
+Kuskus vařený | 20029 | 🍚 | porce 150
+Bulgur suchý | 20012 | 🍚 | porce 60
+Bulgur vařený | 20013 | 🍚 | porce 150
+Pohanka suchá | 20009 | 🍚 | porce 60
+Pohanka vařená | 20010 | 🍚 | porce 170
+Jáhly suché | 20031 | 🍚 | porce 60
+Jáhly vařené | 20032 | 🍚 | porce 170
+Quinoa suchá | 20035 | 🍚 | porce 60
+Quinoa vařená | 20137 | 🍚 | porce 170
+Kroupy suché | 20005 | 🍚 | porce 60 | ječné
+Kroupy vařené | 20006 | 🍚 | porce 160 | ječné
+Ovesné vločky | 8120 | 🥣 | porce 50, lžíce 10
+Ovesné otruby | 20033 | 🥣 | lžíce 8
+Pšeničné otruby | 20077 | 🥣 | lžíce 4
+Pšeničné klíčky | 20078 | 🥣 | lžíce 7
+Müsli zapékané | 8037 | 🥣 | porce 50 | granola
+Kukuřičné lupínky | 8506 | 🥣 | porce 30 | corn flakes cereálie
+Pšeničná mouka hladká | 20481 | 🌾 | lžíce 10, hrnek 130 | polohrubá hrubá
+Pšeničná mouka celozrnná | 20080 | 🌾 | lžíce 10
+Žitná mouka | 20064 | 🌾 | lžíce 10
+Krupice | 20066 | 🌾 | lžíce 12 | krupička
+Kukuřičná krupice | 20022 | 🌽 | porce 50 | polenta
+Kukuřičný škrob | 20027 | 🌽 | lžíce 8 | maizena
+Rýžová mouka | 20061 | 🌾 | lžíce 10
+Čočka suchá | 16069 | 🫘 | porce 60
+Čočka vařená | 16070 | 🫘 | porce 200
+Cizrna suchá | 16056 | 🫘 | porce 60
+Cizrna vařená | 16057 | 🫘 | porce 150
+Fazole červené suché | 16032 | 🫘 | porce 60
+Fazole červené vařené | 16033 | 🫘 | porce 150
+Fazole bílé vařené | 16050 | 🫘 | porce 150
+Fazole černé vařené | 16015 | 🫘 | porce 150
+Hrách suchý | 16085 | 🫛 | porce 60
+Hrách vařený | 16086 | 🫛 | porce 200
+Edamame | 11212 | 🫛 | porce 100
+Tofu | 16427 | 🧊 | porce 100, kostka 180
+Tofu pevné | 16126 | 🧊 | porce 100, kostka 180
+Tempeh | 16114 | 🧊 | porce 100
+Hummus | 16158 | 🥣 | lžíce 20, porce 50
+Pšeničný lepek | 48052 | 🌾 | lžíce 8 | seitan
+Mandle | 12061 | 🌰 | hrst 30, kus 1.2
+Vlašské ořechy | 12155 | 🌰 | hrst 30, půlka 4
+Lískové ořechy | 12120 | 🌰 | hrst 30
+Kešu | 12087 | 🥜 | hrst 30
+Arašídy | 16087 | 🥜 | hrst 30 | buráky
+Arašídy pražené | 16390 | 🥜 | hrst 30 | buráky
+Pistácie | 12151 | 🥜 | hrst 30
+Para ořechy | 12078 | 🌰 | kus 5
+Makadamové ořechy | 12131 | 🌰 | hrst 30
+Pekanové ořechy | 12142 | 🌰 | hrst 30
+Piniové oříšky | 12147 | 🌰 | lžíce 10
+Kaštany jedlé | 12098 | 🌰 | kus 10
+Arašídové máslo | 16098 | 🥜 | lžíce 16, lžička 8
+Mandlové máslo | 12195 | 🥜 | lžíce 16, lžička 8
+Tahini | 12166 | 🥣 | lžíce 15
+Slunečnicová semínka | 12036 | 🌻 | lžíce 10, hrst 30
+Dýňová semínka | 12014 | 🎃 | lžíce 10, hrst 30
+Lněná semínka | 12220 | 🌱 | lžíce 10
+Chia semínka | 12006 | 🌱 | lžíce 12
+Sezam | 12023 | 🌱 | lžíce 9
+Mák | 2033 | 🌱 | lžíce 9
+Kokos strouhaný | 12108 | 🥥 | lžíce 6
+Kokosové mléko z plechovky | 12118 | 🥥 | porce 100 | ml
+Syrovátkový protein | 14066 | 💪 | odměrka 30 | whey proteinový prášek
+Syrovátkový izolát | 14058 | 💪 | odměrka 30 | whey isolate protein
+Sójový protein | 16122 | 💪 | odměrka 30 | rostlinný
+Želatina | 19177 | 🧂 | lžíce 7
+
+[spices]
+Olivový olej | 4053 | 🫒 | lžíce 12, lžička 4
+Řepkový olej | 4582 | 🍶 | lžíce 12, lžička 4
+Slunečnicový olej | 4506 | 🌻 | lžíce 12, lžička 4
+Kokosový olej | 4047 | 🥥 | lžíce 12, lžička 4
+Sezamový olej | 4058 | 🍶 | lžička 4
+Sádlo | 4002 | 🧈 | lžíce 12, na chléb 10
+Margarín | 4610 | 🧈 | lžíce 12, na chléb 10 | rama
+Majonéza | 4025 | 🥣 | lžíce 15
+Majonéza light | 4641 | 🥣 | lžíce 15
+Tatarská omáčka | 4025:600 + 11940:150 + 11282:60 + 1056:150 + 2046:20 > 980 | 🥣 | lžíce 20, porce 50 | tatarka
+Kečup | 11935 | 🍅 | lžíce 17
+Hořčice | 2046 | 🌭 | lžička 6, lžíce 16
+Sójová omáčka | 16123 | 🍶 | lžíce 16
+BBQ omáčka | 6150 | 🍶 | lžíce 17
+Worcesterská omáčka | 6971 | 🍶 | lžička 5 | worchester
+Teriyaki omáčka | 6112 | 🍶 | lžíce 18
+Rajčatová omáčka na těstoviny | 6931 | 🍅 | porce 125
+Salsa | 6164 | 🌶️ | lžíce 16
+Česnekový dresink | 1116:700 + 4025:250 + 11215:20 + 2047:6 > 976 | 🥣 | lžíce 18
+Ranch dresink | 4639 | 🥣 | lžíce 15
+Ocet | 2053 | 🍶 | lžíce 15
+Jablečný ocet | 2048 | 🍶 | lžíce 15
+Balzamikový ocet | 2069 | 🍶 | lžíce 16
+Sůl | 2047 | 🧂 | lžička 6, špetka 0.5
+Pepř černý | 2030 | 🧂 | lžička 2
+Paprika mletá | 2028 | 🌶️ | lžička 2
+Kurkuma | 2043 | 🧂 | lžička 3
+Skořice | 2010 | 🧂 | lžička 2.5
+Oregano | 2027 | 🌿 | lžička 1
+Křen | 2055 | 🥕 | lžíce 15
+Droždí sušené | 18375 | 🧂 | sáček 7
+Kakao holandské | 19165 | 🍫 | lžíce 6
+
+[sweets]
+Cukr | 19335 | 🍬 | kostka 4, lžička 4, lžíce 12 | krystal krupice
+Třtinový cukr | 19334 | 🍬 | lžička 4
+Med | 19296 | 🍯 | lžička 7, lžíce 21
+Javorový sirup | 19353 | 🍁 | lžíce 20
+Džem | 19297 | 🍓 | lžička 7, lžíce 20 | marmeláda
+Povidla švestková | 9291!energy=215,carbohydrates=51,sugars=42,fiber=3 | 🍇 | lžíce 20
+Čokoládovo-oříšková pomazánka | 19125 | 🍫 | lžička 7, lžíce 19 | nutella
+Mléčná čokoláda | 19120 | 🍫 | čtvereček 5, řádek 20, tabulka 100
+Hořká čokoláda 70 % | 19904 | 🍫 | čtvereček 5, řádek 20, tabulka 100
+Hořká čokoláda 50 % | 19902 | 🍫 | čtvereček 5, řádek 20, tabulka 100
+Bílá čokoláda | 19087 | 🍫 | čtvereček 5, řádek 20, tabulka 100
+Bonbony tvrdé | 19107 | 🍬 | kus 5
+Želé bonbony | 19106 | 🍬 | hrst 30 | gumoví medvídci
+Karamely | 19074 | 🍬 | kus 8
+Marshmallow | 19116 | 🍬 | kus 7
+Marcipán | 12071 | 🍬 | porce 25
+Vanilková zmrzlina | 19095 | 🍨 | kopeček 60
+Čokoládová zmrzlina | 19270 | 🍨 | kopeček 60
+Ovocný sorbet | 19097 | 🍧 | kopeček 60
+Čokoládový pudink | 19183 | 🍮 | kelímek 125
+Vanilkový pudink | 19201 | 🍮 | kelímek 125
+Mléčná rýže | 19193 | 🍮 | kelímek 175
+Sušenky s čokoládou | 18159 | 🍪 | kus 12 | cookies
+Zázvorky | 18172 | 🍪 | kus 7 | perníčky
+Plněná oplatka | 18159!energy=520,proteins=5.5,fat=27,saturatedFat=16,carbohydrates=62,sugars=38,fiber=2,salt=0.3,cholesterol=2 | 🧇 | kus 45 | tatranka
+Brownies | 18151 | 🍫 | kus 60
+Muffin borůvkový | 18274 | 🧁 | kus 90
+Donut | 18255 | 🍩 | kus 60
+Cheesecake | 18147 | 🍰 | kousek 110
+Čokoládový dort | 18096 | 🍰 | kousek 100
+Piškoty | 18133!energy=385,proteins=10,fat=4,saturatedFat=1.2,carbohydrates=77,sugars=42,fiber=1.5,salt=0.15 | 🍪 | kus 2, hrst 20
+Větrník | 18237:300 + 1052:350 + 19201:300 + 19074:120 > 1070 | 🍩 | kus 110
+Tvarohový dezert ovocný | 1012!energy=145,proteins=6.5,fat=5.5,saturatedFat=3.6,carbohydrates=17,sugars=16,fiber=0.2,salt=0.1 | 🍮 | kelímek 80 | termix
+Bramborové chipsy | 19411 | 🥔 | hrst 25, sáček 140 | brambůrky
+Tortilla chipsy | 19056 | 🌽 | hrst 25 | nachos
+Solené tyčinky | 19047 | 🥨 | hrst 25 | preclíky
+Krekry | 18229 | 🍘 | kus 3, hrst 25
+Popcorn bez oleje | 19034 | 🍿 | miska 25
+Popcorn s olejem a solí | 19035 | 🍿 | miska 35
+Rýžové chlebíčky | 19051 | 🍘 | kus 8 | racio
+Müsli tyčinka | 25056 | 🍫 | kus 30 | cereální tyčinka
+
+[beverages]
+Voda | 14429 | 💧 | sklenice 250, láhev 500 | ml pitná
+Káva | 14209 | ☕ | šálek 150, hrnek 250 | ml překapávaná turecká
+Espresso | 14210 | ☕ | šálek 30, dvojité 60 | ml
+Káva bez kofeinu | 14201 | ☕ | šálek 150 | ml
+Káva s mlékem | 14209:850 + =Mléko polotučné 1,5 %:150 > 1000 | ☕ | hrnek 250 | ml
+Cappuccino | 14210:300 + =Mléko polotučné 1,5 %:1200 > 1500 | ☕ | šálek 150 | ml kapučíno
+Caffè latte | 14210:300 + =Mléko polotučné 1,5 %:2000 > 2300 | ☕ | sklenice 250 | ml latté
+Černý čaj | 14355 | 🍵 | hrnek 250 | ml
+Zelený čaj | 14278 | 🍵 | hrnek 250 | ml
+Bylinný čaj | 14381 | 🍵 | hrnek 250 | ml ovocný
+Kakao s mlékem | =Mléko polotučné 1,5 %:1000 + 19165:20 + 19335:40 > 1050 | ☕ | hrnek 250 | ml
+Pomerančový džus | 9209 | 🧃 | sklenice 250 | ml
+Pomerančová šťáva čerstvá | 9206 | 🧃 | sklenice 250 | ml
+Jablečný džus | 9016 | 🧃 | sklenice 250 | ml
+Ananasový džus | 9273 | 🧃 | sklenice 250 | ml
+Mrkvová šťáva | 11655 | 🧃 | sklenice 250 | ml
+Rajčatová šťáva | 11540 | 🧃 | sklenice 250 | ml
+Kola | 14400 | 🥤 | sklenice 250, plechovka 330, láhev 500 | ml cola
+Kola bez cukru | 14416 | 🥤 | sklenice 250, plechovka 330, láhev 500 | ml cola zero light
+Bylinná kolová limonáda | 14400!energy=32,carbohydrates=8,sugars=8 | 🥤 | sklenice 300, láhev 500 | ml kofola
+Citronová limonáda | 14145 | 🥤 | sklenice 250, plechovka 330 | ml sprite
+Pomerančová limonáda | 14150 | 🥤 | sklenice 250, plechovka 330 | ml fanta
+Tonic | 14155 | 🥤 | sklenice 250 | ml
+Ledový čaj | 14476 | 🧋 | sklenice 250, láhev 500 | ml
+Voda se sirupem | 14429:920 + 19335:80 > 1000 | 🥤 | sklenice 250 | ml šťáva
+Energetický nápoj | 14154 | ⚡ | plechovka 250, velká plechovka 500 | ml red bull
+Energetický nápoj bez cukru | 14156 | ⚡ | plechovka 250, velká plechovka 500 | ml
+Iontový nápoj | 14460 | 🥤 | láhev 500 | ml
+Pivo 10° | 14003!energy=37,alcohol=3.2,carbohydrates=3,sugars=0.3,proteins=0.4 | 🍺 | půllitr 500, malé 300 | ml výčepní
+Pivo 12° | 14003 | 🍺 | půllitr 500, malé 300 | ml ležák
+Nealkoholické pivo | 14003!energy=24,alcohol=0.4,carbohydrates=5,sugars=2.5,proteins=0.3 | 🍺 | půllitr 500 | ml
+Červené víno | 14096 | 🍷 | sklenka 150, dvojka 200 | ml
+Bílé víno | 14106 | 🥂 | sklenka 150, dvojka 200 | ml
+Destilát 40 % | 14037 | 🥃 | malý panák 20, velký panák 40 | ml rum vodka whisky slivovice
+Mandlový nápoj bez cukru | 14091!vitaminD=0,vitaminA=0,vitaminE=1 | 🥛 | sklenice 250 | ml mléko
+Sójový nápoj | 16120 | 🥛 | sklenice 250 | ml mléko
+Rýžový nápoj | 14639!vitaminD=0,vitaminA=0 | 🥛 | sklenice 250 | ml mléko
+Kokosová voda | 12119 | 🥥 | sklenice 250 | ml
+
+[dishes]
+Houskový knedlík | 20481:500 + 1123:50 + 1077:250 + =Rohlík:100 + 2047:8 + 18375:7 > 1020 | 🍞 | plátek 35, porce 5 plátků 175
+Bramborový knedlík | 11367:1000 + 20481:300 + 20066:50 + 1123:50 + 2047:12 > 1400 | 🥔 | plátek 30, porce 180
+Špekový knedlík | 20481:300 + =Rohlík:250 + 1077:250 + 1123:100 + 10123:200 + 11282:60 + 2047:6 > 1150 | 🥟 | kus 90
+Ovocné knedlíky | 20481:350 + =Tvaroh polotučný:250 + 1123:50 + 1145:60 + 9279:500 + 19336:60 + =Tvaroh tvrdý na strouhání:80 > 1400 | 🍑 | kus 80 | švestkové jahodové meruňkové
+Bramborová kaše | 11367:1000 + 1077:200 + 1145:40 + 2047:8 > 1240 | 🥔 | porce 250
+Bramborový salát s majonézou | 11367:1000 + 4025:200 + 11937:150 + 11125:100 + 11313:100 + 1129:150 + 11282:50 + 2047:8 > 1758 | 🥗 | porce 250
+Bramborák | 11352:1000 + 20481:150 + 1123:100 + 11215:12 + 2047:12 + 4582:80 > 1100 | 🥔 | kus 100
+Hranolky pečené v troubě | 11403 | 🍟 | porce 150
+Hranolky smažené | 21138 | 🍟 | malé 80, střední 115, porce 150
+Krokety | 11370 | 🥔 | porce 150
+Šťouchané brambory | 11367:1000 + 1145:40 + 11282:80 + 2047:8 > 1110 | 🥔 | porce 250
+Svíčková na smetaně bez knedlíků | 23584:700 + 11124:200 + 11141:150 + 11298:120 + 11282:120 + 4582:50 + 1052:250 + 20481:30 + 19335:25 + 2047:12 > 1600 | 🥘 | porce 300 | omáčka
+Svíčková s knedlíky | =Svíčková na smetaně bez knedlíků:300 + =Houskový knedlík:175 > 475 | 🥘 | porce 475
+Hovězí guláš | 23584:800 + 11282:600 + 4002:60 + 2028:20 + 20481:30 + 11546:30 + 2047:14 > 1500 | 🥘 | porce 300
+Guláš s knedlíky | =Hovězí guláš:300 + =Houskový knedlík:175 > 475 | 🥘 | porce 475
+Segedínský guláš | 10074:700 + 11439:500 + 11282:150 + 4002:40 + 1056:200 + 20481:30 + 2028:10 + 2047:6 > 1450 | 🥘 | porce 300
+Dušené zelí | 11109:1000 + 4002:40 + 11282:100 + 19335:40 + 20481:15 + 2053:20 + 2047:9 > 950 | 🥬 | porce 150
+Vepřo knedlo zelo | =Vepřová plec pečená:130 + =Houskový knedlík:175 + =Dušené zelí:150 > 455 | 🍽️ | porce 455
+Rajská omáčka s hovězím | 23584:600 + 11546:200 + 11282:120 + 11124:120 + 1145:50 + 20481:50 + 19335:50 + 2047:12 > 1600 | 🥘 | porce 300
+Koprová omáčka s vejcem | 1077:500 + 1052:200 + 1145:50 + 20481:60 + 2045:40 + 19335:20 + 2053:20 + 1129:220 + 2047:9 > 1200 | 🥘 | porce 300
+Kuře na paprice | 5096:700 + 11282:200 + 1145:40 + 2028:15 + 1052:200 + 20481:30 + 2047:10 > 1250 | 🥘 | porce 300
+Vepřový řízek smažený | 10225:600 + 20481:60 + 1123:100 + 18079:100 + 4582:80 + 2047:8 > 820 | 🍽️ | kus 130
+Kuřecí řízek smažený | 5062:600 + 20481:60 + 1123:100 + 18079:100 + 4582:80 + 2047:8 > 820 | 🍽️ | kus 130
+Smažený sýr | =Eidam 30 %:600 + 20481:50 + 1123:100 + 18079:100 + 4582:80 > 890 | 🧀 | kus 150 | smažák
+Smažený květák | 11136:800 + 20481:60 + 1123:100 + 18079:110 + 4582:100 + 2047:8 > 1080 | 🥦 | porce 200
+Smažený kapr | 15008:700 + 20481:60 + 1123:100 + 18079:100 + 4582:80 + 2047:8 > 900 | 🐟 | porce 180
+Rybí filé smažené | 15066:600 + 20481:60 + 1123:100 + 18079:100 + 4582:80 + 2047:7 > 830 | 🐟 | kus 120 | rybí prsty
+Sekaná | 10219:500 + 23572:500 + 1123:100 + =Rohlík:100 + 1077:100 + 11282:80 + 2047:15 > 1120 | 🍖 | plátek 100
+Karbanátek | 10219:400 + 23572:400 + 1123:100 + =Rohlík:120 + 11282:80 + 18079:80 + 4582:60 + 2047:13 > 1050 | 🍖 | kus 100 | fašírka
+Plněný paprikový lusk v rajské | 10219:400 + 20445:150 + 11333:500 + 11547:600 + 11282:80 + 19335:40 + 20481:40 + 4582:40 + 2047:13 > 1850 | 🫑 | porce 350 | plněná paprika
+Čočka na kyselo | 16070:1000 + 11282:120 + 20481:30 + 4002:40 + 19335:12 + 2053:40 + 2047:9 > 1200 | 🫘 | porce 300
+Fazole na smetaně | 16050:800 + 1052:200 + 11282:100 + 1145:30 + 20481:25 + 2047:9 > 1200 | 🫘 | porce 300
+Chilli con carne | 23562:500 + 16033:500 + 11531:500 + 11282:150 + 4053:25 + 2028:8 + 2047:12 > 1550 | 🌶️ | porce 350
+Špagety bolognese | 20421:1000 + 23567:400 + 11531:400 + 11282:100 + 11124:80 + 4053:25 + 1033:40 + 2047:9 > 1900 | 🍝 | porce 400 | boloňské
+Špagety carbonara | 20421:1000 + 10862:120 + 1125:100 + 1033:100 + 4053:15 > 1330 | 🍝 | porce 350
+Zapečené těstoviny s uzeným | 20421:1000 + 7029:250 + 1123:200 + 1077:250 + =Eidam 30 %:100 + 11282:80 + 2047:4 > 1700 | 🍝 | porce 350 | šunkofleky
+Kuřecí rizoto | 20445:900 + 5064:300 + 11313:150 + 11125:100 + 11282:100 + 4582:30 + =Eidam 30 %:60 + 2047:9 > 1640 | 🍚 | porce 350
+Kuřecí kari s rýží | 5062:500 + 12118:300 + 11282:150 + 11821:150 + 4582:25 + 20445:800 + 2043:5 + 2047:9 > 1850 | 🍛 | porce 400 | curry
+Kuřecí čína | 5062:500 + 11246:150 + 11124:150 + 11821:150 + 16123:40 + 4582:40 + 20027:20 + 16390:50 > 1000 | 🥡 | porce 250
+Halušky s brynzou a slaninou | 11352:700 + 20481:350 + 1123:50 + 1019:250 + 10862:120 + 2047:6 > 1600 | 🥘 | porce 350 | brynzové
+Lečo s vejci | 11821:500 + 11529:500 + 11282:150 + 1123:250 + 4582:30 + 2047:10 > 1250 | 🍳 | porce 300
+Tortilla s kuřecím masem | 18364:62 + 5064:80 + 11252:30 + 11529:30 + 4641:15 + 1009:15 > 232 | 🌯 | kus 230 | wrap
+Párek v rohlíku | =Rohlík:60 + 7950:70 + 11935:10 + 2046:5 > 145 | 🌭 | kus 145 | hot dog
+Hamburger | 21107 | 🍔 | kus 110
+Cheeseburger | 21096 | 🍔 | kus 190
+Kuřecí nugetky | 21229 | 🍗 | kus 17
+Kebab v housce | 18041:110 + 5098:120 + 11109:50 + 11529:30 + 11205:30 + 1116:30 + 4641:15 + 2047:1.5 > 386 | 🥙 | kus 385 | döner gyros
+Pizza sýrová | 21299 | 🍕 | plátek 110, celá 450 | margherita
+Pizza se salámem | 21302 | 🍕 | plátek 110, celá 480
+Obložený chlebíček | =Veka:35 + =Bramborový salát s majonézou:30 + =Šunka vepřová:15 + =Eidam 30 %:8 + 1129:10 + 11937:6 > 104 | 🥪 | kus 105
+Šopský salát | 11529:400 + 11205:400 + 11821:200 + 11282:60 + 1019:200 + 4053:35 + 2047:4 > 1299 | 🥗 | porce 300
+Caesar salát s kuřecím masem | 11250:400 + 5064:300 + 18242:80 + 1033:60 + 4025:80 + 4053:20 > 940 | 🥗 | porce 300
+Okurkový salát | 11205:1000 + 19335:30 + 2053:40 + 2047:8 > 1078 | 🥒 | porce 150
+Řecký salát | 11529:400 + 11205:400 + 11821:150 + 11282:60 + 1019:200 + 9193:80 + 4053:40 + 2047:3 > 1333 | 🥗 | porce 300
+Ovesná kaše s mlékem | 8120:100 + =Mléko polotučné 1,5 %:500 > 560 | 🥣 | porce 300
+Ovesná kaše z vody | 8121 | 🥣 | porce 250
+Krupicová kaše | 20066:100 + =Mléko polotučné 1,5 %:1000 + 19335:30 + 1145:20 + 19165:5 > 1100 | 🥣 | porce 300
+Rýžový nákyp | 20445:800 + 1077:300 + 1123:150 + 19335:90 + 1145:50 + 9003:300 > 1500 | 🍚 | porce 300
+Žemlovka | =Rohlík:300 + 1077:500 + 1123:100 + 9003:600 + 19335:80 + 1145:50 + 9298:50 > 1450 | 🍎 | porce 300
+Vaječná omeleta | 1123:180 + 1145:10 + 2047:1 > 175 | 🍳 | ze 3 vajec 175
+Vaječná pomazánka | 1129:400 + 4025:80 + 1145:60 + 2046:15 + 11282:30 + 2047:5 > 590 | 🥚 | lžíce 25, na krajíc 40
+Tvarohová pomazánka s pažitkou | =Tvaroh polotučný:500 + 1145:60 + 11156:25 + 11215:5 + 2047:6 > 596 | 🥣 | lžíce 25, na krajíc 40
+Pomazánka z tuňáka | 15121:260 + =Čerstvý smetanový sýr:150 + 11282:40 + 2047:2 > 452 | 🐟 | lžíce 25, na krajíc 40
+Česnečka | 11367:250 + 11215:20 + 4002:15 + 2047:8 > 1000 | 🍲 | talíř 300
+Bramboračka | 11352:400 + 11124:80 + 11141:60 + 11260:60 + 20481:25 + 4002:25 + 2047:9 > 1100 | 🍲 | talíř 300 | bramborová polévka
+Kulajda | 11367:250 + 11260:80 + 1056:200 + 20481:30 + 2045:15 + 1123:150 + 1145:15 + 2047:9 + 2053:15 > 1200 | 🍲 | talíř 300
+Vývar s masem a nudlemi | 20110:80 + 5098:60 + 11125:50 + 11141:20 + 4002:4 + 2047:8 > 1000 | 🍜 | talíř 300 | slepičí hovězí kuřecí polévka
+Gulášová polévka | 23584:200 + 11352:250 + 11282:150 + 4002:30 + 20481:30 + 2028:8 + 2047:10 > 1100 | 🍲 | talíř 300
+Dršťková polévka | 13341:300 + 11282:150 + 4002:35 + 20481:40 + 2028:10 + 11215:8 + 2047:10 > 1100 | 🍲 | talíř 300
+Zelňačka | 11439:300 + 11352:200 + 7059:100 + 11282:80 + 1056:100 + 20481:20 + 2028:5 + 2047:3 > 1150 | 🍲 | talíř 300 | zelná polévka
+Rajská polévka | 11546:120 + 11282:80 + 1145:30 + 20481:30 + 19335:25 + 20421:80 + 2047:8 > 1050 | 🍅 | talíř 300
+Čočková polévka | 16070:350 + 11124:80 + 11282:80 + 11367:100 + 4002:20 + 20481:15 + 2047:9 > 1100 | 🍲 | talíř 300
+Hrachová polévka | 16086:450 + 11282:80 + 4002:25 + 20481:20 + 11215:5 + =Rohlík:40 + 2047:9 > 1100 | 🍲 | talíř 300
+Hrachová kaše | 16086:1000 + 4002:30 + 11282:80 + 2047:8 > 1080 | 🫛 | porce 250
+Dýňová polévka | 11485:600 + 11282:80 + 1052:80 + 1145:20 + 2047:8 > 1050 | 🎃 | talíř 300
+Brokolicová polévka krémová | 11091:500 + 11367:150 + 1052:80 + 1145:20 + 11282:50 + 2047:8 > 1050 | 🥦 | talíř 300

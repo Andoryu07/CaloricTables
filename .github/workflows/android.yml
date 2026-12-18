@@ -71,6 +71,14 @@ jobs:
           emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
           script: bash scripts/tryOnEmulator.sh android/app/build/outputs/apk/preview/app-preview.apk
 
+      - name: Keep the emulator screenshot
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: emulator
+          path: emulator.png
+          if-no-files-found: ignore
+
       - name: Build the signed APK
         if: env.HAS_KEY == 'true'
         working-directory: android

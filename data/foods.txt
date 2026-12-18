@@ -151,8 +151,8 @@ Kachna pečená s kůží | 5140 | 🦆 | porce 180
 Husa pečená s kůží | 5147 | 🦆 | porce 180
 Hovězí zadní syrové | 23584 | 🥩 | porce 150 | hovězí maso
 Hovězí plec dušená | 23090 | 🥩 | porce 120 | hovězí maso dušené
-Hovězí svíčková syrová | 23628 | 🥩 | steak 200
-Hovězí steak rump syrový | 23629 | 🥩 | steak 200
+Hovězí svíčková grilovaná | 23628 | 🥩 | steak 150
+Hovězí steak grilovaný | 23629 | 🥩 | steak 150 | rump
 Hovězí hrudí | 13023 | 🥩 | porce 150
 Hovězí mleté 5 % tuku | 23557 | 🥩 | porce 125
 Hovězí mleté 10 % tuku | 23562 | 🥩 | porce 125
@@ -171,7 +171,7 @@ Vepřový bůček syrový | 10005 | 🥓 | porce 100
 Vepřová žebra dušená | 10089 | 🍖 | porce bez kosti 200
 Vepřové mleté maso | 10219 | 🥩 | porce 125
 Vepřová játra | 10110 | 🥩 | porce 120
-Jehněčí kýta syrová | 17014 | 🥩 | porce 150
+Jehněčí kýta pečená | 17014 | 🥩 | porce 130
 Jehněčí mleté | 17224 | 🥩 | porce 125
 Králík syrový | 17177 | 🐇 | porce 150
 Králík pečený | 17178 | 🐇 | porce 120

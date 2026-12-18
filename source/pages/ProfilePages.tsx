@@ -360,20 +360,20 @@ export function RemindersPage() {
                 value={reminders.waterTo}
                 onChange={(waterTo) => void change({ waterTo })}
               />
-              <TextField
-                select
-                label={texts.reminders.every}
-                value={reminders.waterEveryHours}
-                margin="dense"
-                onChange={(event) => void change({ waterEveryHours: Number(event.target.value) })}
-              >
-                {[1, 2, 3, 4].map((hours) => (
-                  <MenuItem key={hours} value={hours}>
-                    {texts.reminders.everyHours(hours)}
-                  </MenuItem>
-                ))}
-              </TextField>
             </Stack>
+            <TextField
+              select
+              label={texts.reminders.every}
+              value={reminders.waterEveryHours}
+              margin="dense"
+              onChange={(event) => void change({ waterEveryHours: Number(event.target.value) })}
+            >
+              {[1, 2, 3, 4].map((hours) => (
+                <MenuItem key={hours} value={hours}>
+                  {texts.reminders.everyHours(hours)}
+                </MenuItem>
+              ))}
+            </TextField>
           </SwitchRow>
           <SwitchRow
             label={texts.reminders.supplements}

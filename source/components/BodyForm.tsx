@@ -84,13 +84,15 @@ export function BodyFields({ values, onChange }: SectionProps) {
 }
 
 export function ActivityFields({ values, onChange }: SectionProps) {
+  const chosen = activityLevels.find((level) => level.key === values.activity);
   return (
     <TextField
       select
       label={texts.profile.activity}
       value={values.activity}
       onChange={(event) => onChange({ activity: event.target.value as ActivityLevel })}
-      helperText={activityLevels.find((level) => level.key === values.activity)?.description}
+      helperText={chosen?.description}
+      slotProps={{ select: { renderValue: () => chosen?.title } }}
     >
       {activityLevels.map((level) => (
         <MenuItem key={level.key} value={level.key}>

@@ -588,7 +588,7 @@ export function DataPage() {
       <input
         ref={fileInput}
         type="file"
-        accept="application/json,.json"
+        accept=".json,application/json,application/octet-stream,text/plain"
         hidden
         onChange={(event) => {
           void readFile(event.target.files?.[0]);

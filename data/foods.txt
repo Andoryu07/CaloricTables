@@ -270,8 +270,8 @@ Zakysaná smetana 15 % | 1056!energy=163,proteins=2.8,fat=15,saturatedFat=9.7,ca
 Kondenzované mléko slazené | 1095 | 🥛 | lžíce 20 | salko
 Máslo | 1145 | 🧈 | lžička 5, lžíce 12, na chléb 10
 Přepuštěné máslo | 1003 | 🧈 | lžíce 12 | ghí
-Vejce | 1123 | 🥚 | kus M 53, kus L 60
-Vejce vařené | 1129 | 🥚 | kus 53
+Vejce | 1123 | 🥚 | kus M 53, kus L 60 | vajíčko vajíčka
+Vejce vařené | 1129 | 🥚 | kus 53 | vajíčko vajíčka
 Vejce smažené | 1128 | 🍳 | kus 50 | volské oko
 Míchaná vejce | 1132 | 🍳 | ze 2 vajec 120, ze 3 vajec 180
 Vaječný bílek | 1124 | 🥚 | kus 35

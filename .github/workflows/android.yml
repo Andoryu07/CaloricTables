@@ -1,0 +1,104 @@
+name: Android app
+
+# Every push to main checks the app and tries it on an Android emulator.
+# With the signing key in the repository secrets, a new version in package.json
+# becomes a release with an APK. Without the key only a test APK is published.
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["**.md", "docs/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: android
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      HAS_KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - name: Install packages
+        run: npm ci
+
+      - name: Check and test
+        run: |
+          npm run lint
+          npm test
+          npm run build
+          npx cap sync android
+
+      - name: Build the test APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assemblePreview --no-daemon --console=plain
+
+      - name: Let the emulator use hardware acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Try the app on an emulator
+        uses: ReactiveCircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: bash scripts/tryOnEmulator.sh android/app/build/outputs/apk/preview/app-preview.apk
+
+      - name: Build the signed APK
+        if: env.HAS_KEY == 'true'
+        working-directory: android
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KALORNIK_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KALORNIK_KEYSTORE: ${{ runner.temp }}/kalornik.jks
+        run: |
+          echo "$KEYSTORE_BASE64" | base64 --decode > "$KALORNIK_KEYSTORE"
+          ./gradlew assembleRelease --no-daemon --console=plain
+          rm "$KALORNIK_KEYSTORE"
+
+      - name: Publish the release
+        if: env.HAS_KEY == 'true'
+        run: |
+          version="$(node -p 'require("./package.json").version')"
+          if gh release view "v$version" > /dev/null 2>&1; then
+            echo "Version $version is already published, raise it in package.json for a new release."
+            exit 0
+          fi
+          cp android/app/build/outputs/apk/release/app-release.apk "Kalornik-$version.apk"
+          gh release create "v$version" "Kalornik-$version.apk" \
+            --target "$GITHUB_SHA" --title "Kalorník $version" --notes-file docs/releaseNotes.md
+
+      - name: Publish the test APK
+        if: env.HAS_KEY != 'true'
+        run: |
+          cp android/app/build/outputs/apk/preview/app-preview.apk Kalornik-test.apk
+          gh release delete test --yes --cleanup-tag > /dev/null 2>&1 || true
+          gh release create test Kalornik-test.apk emulator.png --prerelease \
+            --target "$GITHUB_SHA" --title "Kalorník – zkušební verze" --notes-file docs/testNotes.md

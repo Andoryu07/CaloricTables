@@ -180,7 +180,7 @@ function EnergyCard({ day, onShowNutrients }: { day: Day; onShowNutrients: () =>
             <Typography sx={{ fontSize: 34, fontWeight: 750, lineHeight: 1.1 }}>
               {formatNumber(Math.abs(remaining))}
             </Typography>
-            <Typography variant="body2" color="text.secondary">
+            <Typography variant="body2" color="textSecondary">
               {remaining >= 0 ? texts.today.remaining : texts.today.over}
             </Typography>
           </ProgressRing>
@@ -197,7 +197,7 @@ function EnergyCard({ day, onShowNutrients }: { day: Day; onShowNutrients: () =>
                 {name}
               </Typography>
               <Meter share={(nutrients[key] ?? 0) / Math.max(day.goals[key], 1)} color={color} label={name} />
-              <Typography variant="caption" color="text.secondary" noWrap sx={{ display: "block", mt: 0.5 }}>
+              <Typography variant="caption" color="textSecondary" noWrap sx={{ display: "block", mt: 0.5 }}>
                 {formatNumber(nutrients[key] ?? 0)} / {formatNumber(day.goals[key])} g
               </Typography>
             </Box>
@@ -216,7 +216,7 @@ function EnergyCard({ day, onShowNutrients }: { day: Day; onShowNutrients: () =>
         >
           {smallNutrients.map(({ key, name }) => (
             <Box key={key} sx={{ minWidth: 0 }}>
-              <Typography variant="caption" color="text.secondary">
+              <Typography variant="caption" color="textSecondary">
                 {name}
               </Typography>
               <Typography variant="body2" noWrap sx={{ fontWeight: 600 }}>
@@ -236,7 +236,7 @@ function EnergyCard({ day, onShowNutrients }: { day: Day; onShowNutrients: () =>
 function Figure({ label, value }: { label: string; value: string }) {
   return (
     <Box>
-      <Typography variant="caption" color="text.secondary" sx={{ lineHeight: 1.2, display: "block" }}>
+      <Typography variant="caption" color="textSecondary" sx={{ lineHeight: 1.2, display: "block" }}>
         {label}
       </Typography>
       <Typography sx={{ fontWeight: 650, lineHeight: 1.3 }}>{value}</Typography>
@@ -308,7 +308,7 @@ function MealCard({ meal, date, entries, onAdd }: MealCardProps) {
           <Typography component="h3" sx={{ fontWeight: 650 }} noWrap>
             {mealNames[meal]}
           </Typography>
-          <Typography variant="body2" color="text.secondary" noWrap>
+          <Typography variant="body2" color="textSecondary" noWrap>
             {entries.length === 0
               ? texts.today.emptyMeal
               : `${formatNutrient("energy", total.energy ?? 0)} · B ${formatNumber(total.proteins ?? 0)} · S ${formatNumber(

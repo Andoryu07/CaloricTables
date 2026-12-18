@@ -56,7 +56,7 @@ export function QuickEntrySheet({ onSave, onClose }: QuickEntrySheetProps) {
         </Button>
       }
     >
-      <Typography color="text.secondary">{texts.quick.hint}</Typography>
+      <Typography color="textSecondary">{texts.quick.hint}</Typography>
       <form id="quickEntryForm" onSubmit={submit}>
         <TextField
           label={texts.quick.name}

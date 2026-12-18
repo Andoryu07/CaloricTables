@@ -135,7 +135,7 @@ export function StatisticsPage() {
       </Stack>
 
       <Box sx={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 1 }}>
-        <Tile label={texts.statistics.average} value={formatNutrient("energy", averageOf("energy"))} />
+        <Tile label={texts.statistics.averageEnergy} value={formatNumber(averageOf("energy"))} />
         <Tile label={texts.statistics.loggedDays} value={`${foodDays.length} / ${rangeDays}`} />
         <Tile
           label={texts.statistics.inGoal}
@@ -147,7 +147,7 @@ export function StatisticsPage() {
       <Card>
         <CardContent sx={{ "&:last-child": { pb: 1 } }}>
           {foodDays.length === 0 || !goals ? (
-            <Typography color="text.secondary">{texts.statistics.noData}</Typography>
+            <Typography color="textSecondary">{texts.statistics.noData}</Typography>
           ) : (
             <BarChart
               key={rangeDays}
@@ -190,7 +190,7 @@ export function StatisticsPage() {
                   },
                 ]}
               />
-              <Typography variant="caption" color="text.secondary" sx={{ display: "block", mt: 1 }}>
+              <Typography variant="caption" color="textSecondary" sx={{ display: "block", mt: 1 }}>
                 {texts.statistics.averageNote}
               </Typography>
             </CardContent>
@@ -241,7 +241,7 @@ export function StatisticsPage() {
               format={(value) => `${formatNumber(value, 2)} l`}
             />
           ) : (
-            <Typography color="text.secondary">{texts.statistics.noData}</Typography>
+            <Typography color="textSecondary">{texts.statistics.noData}</Typography>
           )}
         </CardContent>
       </Card>
@@ -255,7 +255,7 @@ function Tile({ label, value }: { label: string; value: string }) {
   return (
     <Card>
       <CardContent sx={{ p: 1.5, "&:last-child": { pb: 1.5 } }}>
-        <Typography variant="caption" color="text.secondary" sx={{ display: "block", lineHeight: 1.25 }}>
+        <Typography variant="caption" color="textSecondary" sx={{ display: "block", lineHeight: 1.25 }}>
           {label}
         </Typography>
         <Typography sx={{ fontWeight: 700, fontSize: 18 }} noWrap>
@@ -280,13 +280,13 @@ function WeightSection({ currentDay, rangeDays }: { currentDay: DateText; rangeD
       <Card>
         <CardContent>
           {shown.length === 0 ? (
-            <Typography color="text.secondary">{texts.statistics.weightEmpty}</Typography>
+            <Typography color="textSecondary">{texts.statistics.weightEmpty}</Typography>
           ) : (
             <>
               <Stack direction="row" spacing={1} sx={{ alignItems: "baseline" }}>
                 <Typography variant="h5">{formatNumber(shown.at(-1)!.weightKg, 1)} kg</Typography>
                 {change !== null && (
-                  <Typography variant="body2" color="text.secondary">
+                  <Typography variant="body2" color="textSecondary">
                     {texts.statistics.change(`${change > 0 ? "+" : ""}${formatNumber(change, 1)}`)}
                   </Typography>
                 )}

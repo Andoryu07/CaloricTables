@@ -221,6 +221,7 @@ export const texts = {
     water: "Voda",
     weight: "Váha",
     average: "Průměr na den",
+    averageEnergy: "Průměr kcal/den",
     loggedDays: "Zapsané dny",
     inGoal: "Dny v cíli",
     macronutrients: "Z čeho máš energii",

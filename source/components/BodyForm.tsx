@@ -75,7 +75,7 @@ export function BodyFields({ values, onChange }: SectionProps) {
       </Stack>
       {isFilled && !profile && <Alert severity="warning">{texts.profile.invalidBody}</Alert>}
       {profile && ageOf(profile) >= 18 && (
-        <Typography variant="body2" color="text.secondary">
+        <Typography variant="body2" color="textSecondary">
           {texts.profile.bodyMassIndex(formatNumber(bodyMassIndex(profile.weightKg, profile.heightCm), 1))}
         </Typography>
       )}
@@ -98,7 +98,7 @@ export function ActivityFields({ values, onChange }: SectionProps) {
             {level.title}
             <Typography
               variant="caption"
-              color="text.secondary"
+              color="textSecondary"
               sx={{ display: "block", whiteSpace: "normal" }}
             >
               {level.description}

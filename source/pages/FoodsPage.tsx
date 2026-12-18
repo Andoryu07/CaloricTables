@@ -101,7 +101,7 @@ export function FoodsPage() {
                         <Typography sx={{ fontWeight: 650 }}>
                           {formatNutrient("energy", perServing.energy ?? 0)}
                         </Typography>
-                        <Typography variant="caption" color="text.secondary">
+                        <Typography variant="caption" color="textSecondary">
                           {texts.foods.perServing}
                         </Typography>
                       </Stack>
@@ -169,7 +169,7 @@ export function EmptyHint({ icon, text }: { icon: string; text: string }) {
       <Typography sx={{ fontSize: 44, lineHeight: 1.2 }} aria-hidden="true">
         {icon}
       </Typography>
-      <Typography color="text.secondary">{text}</Typography>
+      <Typography color="textSecondary">{text}</Typography>
     </Stack>
   );
 }

@@ -31,7 +31,7 @@ export function AchievementsPage() {
         <StreakCard icon="💧" title={texts.achievements.waterStreak} streak={history.streaks.water} />
       </Box>
       {history.streaks.food.isWaitingForToday && (
-        <Typography variant="body2" color="text.secondary" sx={{ mt: 1 }}>
+        <Typography variant="body2" color="textSecondary" sx={{ mt: 1 }}>
           {texts.achievements.waiting}
         </Typography>
       )}
@@ -40,7 +40,7 @@ export function AchievementsPage() {
         <Typography variant="h6" component="h2">
           {texts.navigation.achievements}
         </Typography>
-        <Typography variant="body2" color="text.secondary">
+        <Typography variant="body2" color="textSecondary">
           {texts.achievements.unlockedCount(
             achievements.filter((achievement) => unlockedIds.has(achievement.id)).length,
             achievements.length,
@@ -76,7 +76,7 @@ export function AchievementsPage() {
                     <Typography sx={{ fontWeight: 650, lineHeight: 1.25 }}>{achievement.title}</Typography>
                     <Typography
                       variant="caption"
-                      color="text.secondary"
+                      color="textSecondary"
                       sx={{ display: "block", minHeight: 40, lineHeight: 1.35, mt: 0.25 }}
                     >
                       {achievement.description}
@@ -93,7 +93,7 @@ export function AchievementsPage() {
                           height={6}
                           label={achievement.title}
                         />
-                        <Typography variant="caption" color="text.secondary">
+                        <Typography variant="caption" color="textSecondary">
                           {formatNumber(progress)} / {formatNumber(achievement.target)}
                         </Typography>
                       </>
@@ -113,7 +113,7 @@ function StreakCard({ icon, title, streak }: { icon: string; title: string; stre
   return (
     <Card>
       <CardContent sx={{ p: 2, "&:last-child": { pb: 2 } }}>
-        <Typography variant="body2" color="text.secondary">
+        <Typography variant="body2" color="textSecondary">
           {title}
         </Typography>
         <Stack direction="row" spacing={0.75} sx={{ alignItems: "center" }}>
@@ -127,7 +127,7 @@ function StreakCard({ icon, title, streak }: { icon: string; title: string; stre
             {texts.common.days(streak.current)}
           </Typography>
         </Stack>
-        <Typography variant="caption" color="text.secondary">
+        <Typography variant="caption" color="textSecondary">
           {texts.achievements.longest(streak.longest)}
         </Typography>
       </CardContent>
@@ -180,7 +180,7 @@ function MonthCalendar({ currentDay, results }: MonthCalendarProps) {
           sx={{ display: "grid", gridTemplateColumns: "repeat(7, 1fr)", rowGap: 0.5, justifyItems: "center" }}
         >
           {weekdays.map((weekday) => (
-            <Typography key={weekday} variant="caption" color="text.secondary">
+            <Typography key={weekday} variant="caption" color="textSecondary">
               {weekday}
             </Typography>
           ))}
@@ -252,7 +252,7 @@ function Legend({ label, hasDot = false }: { label: string; hasDot?: boolean }) 
       >
         {hasDot && <Box sx={{ width: 5, height: 5, borderRadius: 3, bgcolor: "primary.contrastText" }} />}
       </Box>
-      <Typography variant="caption" color="text.secondary">
+      <Typography variant="caption" color="textSecondary">
         {label}
       </Typography>
     </Stack>

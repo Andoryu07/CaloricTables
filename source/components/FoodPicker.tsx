@@ -222,7 +222,7 @@ export function FoodPicker({ onPick, onQuickEntry, hiddenFoodId, canCreateFoods 
         <>
           <p className="listSectionTitle">{texts.addFood.local}</p>
           {results.length === 0 ? (
-            <Typography color="text.secondary">{texts.addFood.nothing}</Typography>
+            <Typography color="textSecondary">{texts.addFood.nothing}</Typography>
           ) : (
             <FoodList foods={results.slice(0, shownCount)} uses={useById} onPick={onPick} />
           )}
@@ -237,12 +237,12 @@ export function FoodPicker({ onPick, onQuickEntry, hiddenFoodId, canCreateFoods 
               {!isOnlineCurrent ? (
                 <Stack direction="row" spacing={1.5} sx={{ alignItems: "center", py: 1 }}>
                   <CircularProgress size={20} />
-                  <Typography color="text.secondary">{texts.addFood.onlineLoading}</Typography>
+                  <Typography color="textSecondary">{texts.addFood.onlineLoading}</Typography>
                 </Stack>
               ) : online.hasFailed ? (
-                <Typography color="text.secondary">{texts.addFood.onlineFailed}</Typography>
+                <Typography color="textSecondary">{texts.addFood.onlineFailed}</Typography>
               ) : onlineFoods.length === 0 ? (
-                <Typography color="text.secondary">{texts.addFood.onlineEmpty}</Typography>
+                <Typography color="textSecondary">{texts.addFood.onlineEmpty}</Typography>
               ) : (
                 <FoodList foods={onlineFoods} uses={useById} onPick={onPick} />
               )}
@@ -263,7 +263,7 @@ export function FoodPicker({ onPick, onQuickEntry, hiddenFoodId, canCreateFoods 
             ))}
           </Stack>
           {uses && foods && tabFoods.length === 0 ? (
-            <Typography color="text.secondary">{emptyTexts[tab]}</Typography>
+            <Typography color="textSecondary">{emptyTexts[tab]}</Typography>
           ) : (
             <FoodList foods={tabFoods} uses={useById} onPick={onPick} />
           )}
@@ -344,7 +344,7 @@ export function FoodList({ foods, uses, onPick }: FoodListProps) {
               <Typography sx={{ fontWeight: 650 }}>
                 {formatNutrient("energy", food.nutrients.energy ?? 0)}
               </Typography>
-              <Typography variant="caption" color="text.secondary">
+              <Typography variant="caption" color="textSecondary">
                 100 {food.unit}
               </Typography>
             </Box>

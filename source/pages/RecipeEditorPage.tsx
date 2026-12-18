@@ -176,7 +176,7 @@ function RecipeEditor({ original, ingredients: initialIngredients }: RecipeEdito
             isInteger
           />
         </Stack>
-        <Typography variant="caption" color="text.secondary">
+        <Typography variant="caption" color="textSecondary">
           {texts.recipe.cookedWeightHint}
         </Typography>
 
@@ -184,7 +184,7 @@ function RecipeEditor({ original, ingredients: initialIngredients }: RecipeEdito
         <Card>
           {ingredients.length === 0 ? (
             <CardContent>
-              <Typography color="text.secondary">{texts.recipe.noIngredients}</Typography>
+              <Typography color="textSecondary">{texts.recipe.noIngredients}</Typography>
             </CardContent>
           ) : (
             <List disablePadding>
@@ -251,7 +251,7 @@ function RecipeEditor({ original, ingredients: initialIngredients }: RecipeEdito
           sx={{ mt: 3 }}
         />
         {!isValid && (
-          <Typography variant="body2" color="text.secondary">
+          <Typography variant="body2" color="textSecondary">
             {texts.recipe.required}
           </Typography>
         )}

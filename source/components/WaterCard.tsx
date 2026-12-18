@@ -39,7 +39,7 @@ export function WaterCard({ date, day }: { date: DateText; day: Day }) {
           </Typography>
           <Box sx={{ flex: 1, minWidth: 0 }}>
             <Typography sx={{ fontWeight: 650 }}>{texts.water.title}</Typography>
-            <Typography variant="body2" color="text.secondary">
+            <Typography variant="body2" color="textSecondary">
               {formatWater(drunkWater)} / {formatWater(goal)}
               {drunkWater >= goal ? ` · ${texts.water.done}` : ""}
             </Typography>
@@ -75,7 +75,7 @@ export function WaterCard({ date, day }: { date: DateText; day: Day }) {
           </Button>
         </Stack>
         {waterFromDrinks > 0 && (
-          <Typography variant="caption" color="text.secondary" sx={{ display: "block", mt: 1 }}>
+          <Typography variant="caption" color="textSecondary" sx={{ display: "block", mt: 1 }}>
             {texts.water.fromDrinks(formatWater(waterFromDrinks))}
           </Typography>
         )}

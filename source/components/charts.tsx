@@ -149,7 +149,7 @@ export function BarChart({ points, color, goal, goalLabel, name, format }: BarCh
             height={chartHeight}
             role="img"
             aria-label={`${name}, ${goalLabel}`}
-            style={{ display: "block", touchAction: "pan-y" }}
+            style={{ display: "block", overflow: "visible", touchAction: "pan-y" }}
             onPointerDown={(event) => setSelected(indexAt(event, points.length, width))}
             onPointerMove={(event) => setSelected(indexAt(event, points.length, width))}
             onPointerLeave={(event) => event.pointerType === "mouse" && setSelected(null)}
@@ -245,7 +245,7 @@ export function LineChart({ points, color, name, target, format }: LineChartProp
             height={chartHeight}
             role="img"
             aria-label={name}
-            style={{ display: "block", touchAction: "pan-y" }}
+            style={{ display: "block", overflow: "visible", touchAction: "pan-y" }}
             onPointerDown={select}
             onPointerMove={select}
             onPointerLeave={(event) => event.pointerType === "mouse" && setSelected(null)}

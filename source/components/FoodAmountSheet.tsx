@@ -93,7 +93,7 @@ export function FoodAmountSheet({
           <FoodAvatar icon={subject.icon} />
           <Box sx={{ minWidth: 0, flex: 1 }}>
             <Typography sx={{ fontWeight: 700, lineHeight: 1.25 }}>{subject.name}</Typography>
-            <Typography variant="body2" color="text.secondary">
+            <Typography variant="body2" color="textSecondary">
               {[
                 subject.brand,
                 isServing
@@ -193,7 +193,7 @@ export function FoodAmountSheet({
           gap: 1,
           mt: 2.5,
           p: 1.5,
-          borderRadius: 3,
+          borderRadius: 1,
           bgcolor: "action.hover",
         }}
         aria-live="polite"
@@ -212,7 +212,7 @@ export function FoodAmountSheet({
             </Typography>
             <Stack direction="row" spacing={0.5} sx={{ justifyContent: "center", alignItems: "center" }}>
               {color && <Box sx={{ width: 8, height: 8, borderRadius: 4, bgcolor: color, flexShrink: 0 }} />}
-              <Typography variant="caption" color="text.secondary" noWrap>
+              <Typography variant="caption" color="textSecondary" noWrap>
                 {name}
               </Typography>
             </Stack>

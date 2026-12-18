@@ -34,7 +34,7 @@ export function NutrientsPage() {
       <Typography variant="h5" component="h2">
         {dayTitle(date)}
       </Typography>
-      <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
+      <Typography variant="body2" color="textSecondary" sx={{ mt: 0.5 }}>
         {day.entries.length === 0 && day.supplementRecords.length === 0
           ? texts.nutrients.empty
           : texts.nutrients.intro}
@@ -105,7 +105,7 @@ function NutrientRow({ definition, day }: { definition: NutrientDefinition; day:
         </Box>
       )}
       {(isOver || (isIncomplete && value !== undefined)) && (
-        <Typography variant="caption" color="text.secondary">
+        <Typography variant="caption" color="textSecondary">
           {[
             isOver ? `⚠️ ${texts.nutrients.overLimit}` : null,
             isIncomplete && value !== undefined

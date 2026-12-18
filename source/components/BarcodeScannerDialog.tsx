@@ -130,7 +130,7 @@ export function BarcodeScannerDialog({ onDetected, onClose }: BarcodeScannerDial
             height: "24%",
             border: 3,
             borderColor: "primary.light",
-            borderRadius: 3,
+            borderRadius: 1,
             boxShadow: "0 0 0 100vmax rgba(0, 0, 0, 0.45)",
           }}
         />

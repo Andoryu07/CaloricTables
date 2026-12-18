@@ -65,7 +65,7 @@ export function OnboardingPage() {
             <Typography variant="h4" component="h1" sx={{ fontWeight: 750 }}>
               {texts.onboarding.welcome}
             </Typography>
-            <Typography color="text.secondary">{texts.onboarding.intro}</Typography>
+            <Typography color="textSecondary">{texts.onboarding.intro}</Typography>
           </Stack>
         )}
         {step === 1 && (
@@ -91,7 +91,7 @@ export function OnboardingPage() {
             <StepTitle icon="🎉" title={texts.onboarding.result} />
             <Typography sx={{ fontSize: 48, fontWeight: 750, textAlign: "center", mt: 2 }}>
               {formatNumber(suggestion.goals.energy)}{" "}
-              <Typography component="span" variant="h6" color="text.secondary">
+              <Typography component="span" variant="h6" color="textSecondary">
                 kcal
               </Typography>
             </Typography>
@@ -109,7 +109,7 @@ export function OnboardingPage() {
                 {texts.profile.minimum}
               </Alert>
             )}
-            <Typography variant="body2" color="text.secondary">
+            <Typography variant="body2" color="textSecondary">
               {texts.profile.maintenance(formatNumber(suggestion.maintenance))} {texts.profile.estimate}
             </Typography>
           </>
@@ -164,8 +164,8 @@ function StepTitle({ icon, title }: { icon: string; title: string }) {
 
 function Goal({ label, value }: { label: string; value: string }) {
   return (
-    <Box sx={{ p: 1.5, borderRadius: 3, bgcolor: "background.paper", border: 1, borderColor: "divider" }}>
-      <Typography variant="body2" color="text.secondary">
+    <Box sx={{ p: 1.5, borderRadius: 1, bgcolor: "background.paper", border: 1, borderColor: "divider" }}>
+      <Typography variant="body2" color="textSecondary">
         {label}
       </Typography>
       <Typography variant="h6" component="p">

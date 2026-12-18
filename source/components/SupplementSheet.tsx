@@ -171,7 +171,7 @@ export function SupplementSheet({ original, onClose, onDelete }: SupplementSheet
           </Button>
         )}
         <p className="listSectionTitle">{texts.supplements.nutrients}</p>
-        <Typography variant="body2" color="text.secondary">
+        <Typography variant="body2" color="textSecondary">
           {texts.supplements.nutrientsHint}
         </Typography>
         <Box sx={{ display: "grid", gridTemplateColumns: "1fr 1fr", columnGap: 1 }}>

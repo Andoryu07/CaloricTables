@@ -227,7 +227,7 @@ function FoodEditor({ original, initial, barcode: initialBarcode }: FoodEditorPr
         </CardContent>
       </Card>
       {!isValid && (
-        <Typography variant="body2" color="text.secondary" sx={{ mt: 1.5 }}>
+        <Typography variant="body2" color="textSecondary" sx={{ mt: 1.5 }}>
           {texts.foodEditor.required}
         </Typography>
       )}

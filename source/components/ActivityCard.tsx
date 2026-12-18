@@ -48,7 +48,7 @@ export function ActivityCard({ date, day }: { date: DateText; day: Day }) {
         </Typography>
         <Box sx={{ flex: 1, minWidth: 0 }}>
           <Typography sx={{ fontWeight: 650 }}>{texts.activity.title}</Typography>
-          <Typography variant="body2" color="text.secondary">
+          <Typography variant="body2" color="textSecondary">
             {day.activities.length === 0
               ? texts.activity.empty
               : formatNutrient("energy", day.summary.burnedEnergy)}
@@ -177,7 +177,7 @@ function ActivitySheet({ date, weightKg, onClose }: ActivitySheetProps) {
           <NumberField label={texts.activity.energy} value={shownEnergy} onChange={setEnergyText} isInteger />
         </Stack>
         {kind && (
-          <Typography variant="body2" color="text.secondary">
+          <Typography variant="body2" color="textSecondary">
             {texts.activity.estimate(formatNumber(weightKg, 1))}
           </Typography>
         )}

@@ -35,12 +35,12 @@ export function NutrientTable({ nutrients }: { nutrients: Nutrients }) {
                   borderColor: "divider",
                 }}
               >
-                <Typography variant="body2" color={indent ? "text.secondary" : "text.primary"}>
+                <Typography variant="body2" color={indent ? "textSecondary" : "textPrimary"}>
                   {name}
                 </Typography>
                 <Typography
                   variant="body2"
-                  color={nutrients[key] === undefined ? "text.secondary" : "text.primary"}
+                  color={nutrients[key] === undefined ? "textSecondary" : "textPrimary"}
                   sx={{ fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}
                 >
                   {nutrients[key] === undefined ? texts.food.unknown : formatNutrient(key, nutrients[key])}

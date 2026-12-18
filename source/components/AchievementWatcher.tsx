@@ -49,13 +49,13 @@ export function AchievementWatcher() {
             <Typography key={shown.id} className="animatePop" sx={{ fontSize: 72, lineHeight: 1.2 }}>
               {shown.icon}
             </Typography>
-            <Typography variant="overline" color="text.secondary">
+            <Typography variant="overline" color="textSecondary">
               {texts.achievements.unlocked}
             </Typography>
             <Typography variant="h5" component="h2">
               {shown.title}
             </Typography>
-            <Typography color="text.secondary" sx={{ mt: 0.5 }}>
+            <Typography color="textSecondary" sx={{ mt: 0.5 }}>
               {shown.description}
             </Typography>
           </DialogContent>

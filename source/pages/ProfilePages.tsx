@@ -115,7 +115,7 @@ export function ProfilePage() {
               {name || texts.applicationName}
             </Typography>
             {day && (
-              <Typography variant="body2" color="text.secondary">
+              <Typography variant="body2" color="textSecondary">
                 {texts.today.goal}: {formatNutrient("energy", day.goals.energy)}
               </Typography>
             )}
@@ -203,7 +203,7 @@ function BodySettings({ settings, goals, date }: { settings: Settings; goals: Go
       {suggestion && (
         <Card sx={{ mt: 3, borderColor: "primary.main", borderWidth: 2 }}>
           <CardContent>
-            <Typography variant="body2" color="text.secondary">
+            <Typography variant="body2" color="textSecondary">
               {texts.profile.suggestion}
             </Typography>
             <Typography variant="h5" component="p">
@@ -213,7 +213,7 @@ function BodySettings({ settings, goals, date }: { settings: Settings; goals: Go
               {suggestion.isLimitedByMinimum ? `${texts.profile.minimum} ` : ""}
               {texts.profile.maintenance(formatNumber(suggestion.maintenance))}
             </Typography>
-            <Typography variant="caption" color="text.secondary">
+            <Typography variant="caption" color="textSecondary">
               {texts.profile.estimate}
             </Typography>
             <Button
@@ -241,7 +241,7 @@ function BodySettings({ settings, goals, date }: { settings: Settings; goals: Go
           />
         ))}
       </Box>
-      <Typography variant="body2" color="text.secondary" sx={{ mt: 1 }}>
+      <Typography variant="body2" color="textSecondary" sx={{ mt: 1 }}>
         {texts.profile.macroEnergy(
           formatNumber(typedGoals.proteins * 4 + typedGoals.carbohydrates * 4 + typedGoals.fat * 9),
         )}
@@ -595,7 +595,7 @@ export function DataPage() {
           event.target.value = "";
         }}
       />
-      <Typography variant="body2" color="text.secondary" sx={{ mt: 2 }}>
+      <Typography variant="body2" color="textSecondary" sx={{ mt: 2 }}>
         {texts.data.privacy}
       </Typography>
       <ConfirmationDialog
@@ -648,7 +648,7 @@ export function AboutPage() {
         <Typography variant="h5" component="h2">
           {texts.applicationName}
         </Typography>
-        <Typography color="text.secondary">{texts.about.version(__APPLICATION_VERSION__)}</Typography>
+        <Typography color="textSecondary">{texts.about.version(__APPLICATION_VERSION__)}</Typography>
         {typeof check === "object" ? (
           <Alert
             severity="success"
@@ -687,7 +687,7 @@ export function AboutPage() {
       <Alert severity="info" variant="outlined" sx={{ mt: 2 }}>
         {texts.about.medical}
       </Alert>
-      <Typography variant="body2" color="text.secondary" sx={{ mt: 2 }}>
+      <Typography variant="body2" color="textSecondary" sx={{ mt: 2 }}>
         {texts.data.privacy}
       </Typography>
     </>

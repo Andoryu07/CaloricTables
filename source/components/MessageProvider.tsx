@@ -27,7 +27,7 @@ export function MessageProvider({ children }: { children: ReactNode }) {
         <Alert
           severity={message?.isError ? "error" : "success"}
           variant="filled"
-          sx={{ width: "100%", borderRadius: 3, alignItems: "center" }}
+          sx={{ width: "100%", borderRadius: 1, alignItems: "center" }}
           action={
             message?.onUndo && (
               <Button

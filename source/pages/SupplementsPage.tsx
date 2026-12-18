@@ -43,7 +43,7 @@ export function SupplementsPage() {
                 <Typography variant="h6" component="h2">
                   {texts.supplements.today}
                 </Typography>
-                <Typography color="text.secondary">
+                <Typography color="textSecondary">
                   {doneCount === doses.length
                     ? texts.supplements.everyDay
                     : texts.supplements.doneOf(doneCount, doses.length)}
@@ -101,7 +101,7 @@ export function SupplementsPage() {
       >
         {texts.supplements.add}
       </Button>
-      <Typography variant="body2" color="text.secondary" sx={{ mt: 2 }}>
+      <Typography variant="body2" color="textSecondary" sx={{ mt: 2 }}>
         {texts.supplements.disclaimer}
       </Typography>
 

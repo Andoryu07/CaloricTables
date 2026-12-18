@@ -36,6 +36,7 @@ export const theme = createTheme(
     components: {
       MuiButton: { defaultProps: { disableElevation: true }, styleOverrides: { root: { borderRadius: 12 } } },
       MuiTextField: { defaultProps: { fullWidth: true, margin: "normal" } },
+      MuiStack: { defaultProps: { useFlexGap: true } },
       MuiCard: { defaultProps: { variant: "outlined" } },
       MuiChip: { styleOverrides: { root: { fontWeight: 600 } } },
       MuiDialog: { styleOverrides: { paper: { borderRadius: 20 } } },

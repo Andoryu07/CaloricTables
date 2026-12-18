@@ -93,7 +93,7 @@ export function ApplicationLayout() {
                 key={item.path}
                 selected={item === activeItem}
                 onClick={() => navigate(item.path)}
-                sx={{ borderRadius: 3, mb: 0.5 }}
+                sx={{ borderRadius: 1, mb: 0.5 }}
               >
                 <ListItemIcon sx={{ minWidth: 40 }}>{item.icon}</ListItemIcon>
                 <ListItemText primary={item.label} />

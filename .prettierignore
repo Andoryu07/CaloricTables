@@ -1,0 +1,5 @@
+android/
+dist/
+package-lock.json
+source/data/foods.json
+data/usda.json

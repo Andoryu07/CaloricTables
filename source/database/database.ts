@@ -67,6 +67,7 @@ export interface DiaryEntry {
   amount: number;
   /** Values in 100 g or ml, or in one serving of a quick entry. A copy, so later food edits keep history. */
   nutrients: Nutrients;
+  isScanned?: boolean;
   createdAt: number;
 }
 

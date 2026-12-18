@@ -629,6 +629,10 @@ export function AboutPage() {
     setCheck("checking");
     try {
       const response = await fetch(latestReleaseUrl, { signal: AbortSignal.timeout(10_000) });
+      if (response.status === 404) {
+        setCheck("upToDate");
+        return;
+      }
       if (!response.ok) {
         throw new Error(`GitHub answered ${response.status}`);
       }

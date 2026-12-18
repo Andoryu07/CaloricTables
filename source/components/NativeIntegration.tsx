@@ -1,5 +1,5 @@
 import { App } from "@capacitor/app";
-import { StatusBar, Style } from "@capacitor/status-bar";
+import { SystemBars, SystemBarsStyle } from "@capacitor/core";
 import { useColorScheme } from "@mui/material/styles";
 import { useLiveQuery } from "dexie-react-hooks";
 import { useEffect, useRef } from "react";
@@ -53,8 +53,8 @@ export function NativeIntegration() {
     const scheme = colorScheme === "dark" ? "dark" : "light";
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", statusBarColors[scheme]);
     if (isNative) {
-      // Style.Dark means light text on a dark background.
-      void StatusBar.setStyle({ style: scheme === "dark" ? Style.Dark : Style.Light });
+      // SystemBarsStyle.Dark means light icons on a dark background.
+      void SystemBars.setStyle({ style: scheme === "dark" ? SystemBarsStyle.Dark : SystemBarsStyle.Light });
     }
   }, [colorScheme]);
 
